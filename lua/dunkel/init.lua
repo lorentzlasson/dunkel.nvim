@@ -45,9 +45,9 @@ return {
     local black            = '#1a1a1a'
 
     vim.api.nvim_set_hl(0, "Comment",             { fg = gray       })
-    vim.api.nvim_set_hl(0, "Constant",            { fg = foreground })
+    vim.api.nvim_set_hl(0, "Constant",            { fg = red        })
     vim.api.nvim_set_hl(0, "Delimiter",           { fg = white      })
-    vim.api.nvim_set_hl(0, "DiagnosticHint",      { fg = foreground })
+    vim.api.nvim_set_hl(0, "DiagnosticHint",      { fg = gray       })
     vim.api.nvim_set_hl(0, "DiagnosticInfo",      { fg = foreground })
     vim.api.nvim_set_hl(0, "DiagnosticWarn",      { fg = foreground })
     vim.api.nvim_set_hl(0, "DiffDelete",          { fg = foreground })
@@ -56,6 +56,7 @@ return {
     vim.api.nvim_set_hl(0, "Identifier",          { fg = green      })
     vim.api.nvim_set_hl(0, "Normal",              { fg = foreground })
     vim.api.nvim_set_hl(0, "NormalFloat",         { fg = foreground })
+    vim.api.nvim_set_hl(0, "PreProc",             { fg = red        })
     vim.api.nvim_set_hl(0, "Question",            { fg = foreground })
     vim.api.nvim_set_hl(0, "Special",             { fg = red        })
     vim.api.nvim_set_hl(0, "Statement",           { fg = red        })
@@ -67,12 +68,10 @@ return {
     vim.api.nvim_set_hl(0, "WarningMsg",          { fg = foreground })
     vim.api.nvim_set_hl(0, 'FloatBorder',         { fg = gray       })
 
-    vim.api.nvim_set_hl(0, "@variable",           { fg = blue       })
-
-    vim.api.nvim_set_hl(0, "@module.go",          { fg = magenta    })
-    vim.api.nvim_set_hl(0, "@variable.member.go", { fg = green      })
-
     vim.api.nvim_set_hl(0, "@function.call.sql",  { fg = green      })
+    vim.api.nvim_set_hl(0, "@module.go",          { fg = magenta    })
+    vim.api.nvim_set_hl(0, "@variable",           { fg = blue       })
+    vim.api.nvim_set_hl(0, "@variable.member.go", { fg = green      })
 
     vim.api.nvim_set_hl(0, "GitGutterAdd",        { fg = foreground })
     vim.api.nvim_set_hl(0, "GitGutterChange",     { fg = foreground })
