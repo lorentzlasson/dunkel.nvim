@@ -55,9 +55,9 @@ return {
     vim.api.nvim_set_hl(0, "DiagnosticInfo",              { fg = foreground                                })
     vim.api.nvim_set_hl(0, "DiagnosticWarn",              { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiffDelete",                  { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "Directory",                   { fg = blue                                      })
+    vim.api.nvim_set_hl(0, "Directory",                   { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Function",                    { fg = green                                     })
-    vim.api.nvim_set_hl(0, "Identifier",                  { fg = green                                      })
+    vim.api.nvim_set_hl(0, "Identifier",                  { fg = green                                     })
     vim.api.nvim_set_hl(0, "Normal",                      { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                 { fg = foreground                                })
     vim.api.nvim_set_hl(0, "PreProc",                     { fg = red                                       })
@@ -74,13 +74,16 @@ return {
     vim.api.nvim_set_hl(0, 'FloatBorder',                 { fg = gray                                      })
 
     vim.api.nvim_set_hl(0, "@function.call.sql",          { fg = green                                     })
+    vim.api.nvim_set_hl(0, "@lsp.mod.defaultLibrary.lua", { fg = red                                       })
     vim.api.nvim_set_hl(0, "@module.go",                  { fg = magenta                                   })
     vim.api.nvim_set_hl(0, "@variable",                   { fg = blue                                      })
-    vim.api.nvim_set_hl(0, "@variable.member.go",         { fg = blue                                     })
-    vim.api.nvim_set_hl(0, "@lsp.mod.defaultLibrary.lua", { fg = red                                       })
+    vim.api.nvim_set_hl(0, "@variable.member.go",         { fg = blue                                      })
 
     vim.api.nvim_set_hl(0, "GitGutterAdd",                { fg = foreground                                })
     vim.api.nvim_set_hl(0, "GitGutterChange",             { fg = foreground                                })
     vim.api.nvim_set_hl(0, "GitGutterDelete",             { fg = foreground                                })
+
+    vim.api.nvim_set_hl(0, "NvimTreeFolderIcon",          { fg = blue                                      })
+    vim.api.nvim_set_hl(0, "NvimTreeGitDirtyIcon",        { fg = magenta                                   })
   end
 }
