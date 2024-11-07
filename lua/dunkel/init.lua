@@ -16,7 +16,7 @@ return {
     local blue_dark         = '#759ab8'
     local blue_light        = '#b9ccda'
 
-    local green             = '#93b18f'
+    local green             = '#97C8A1'
     local green_dark        = '#769c71'
     local green_light       = '#b0c6ad'
 
@@ -75,7 +75,7 @@ return {
 
     vim.api.nvim_set_hl(0, "@function.call.sql",          { fg = green                                     })
     vim.api.nvim_set_hl(0, "@lsp.mod.defaultLibrary.lua", { fg = red                                       })
-    vim.api.nvim_set_hl(0, "@module.go",                  { fg = magenta                                   })
+    vim.api.nvim_set_hl(0, "@module.go",                  { fg = foreground                                })
     vim.api.nvim_set_hl(0, "@variable",                   { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@variable.member.go",         { fg = blue                                      })
 
