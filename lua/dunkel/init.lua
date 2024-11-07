@@ -8,7 +8,7 @@ return {
     local background_dark   = '#202020'
     local background_light  = '#383838'
 
-    local foreground        = '#dfbf8e'
+    local foreground        = '#e1bf94'
     local foreground_dark   = '#d4a866'
     local foreground_light  = '#ead6b6'
 
