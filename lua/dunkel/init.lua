@@ -12,11 +12,11 @@ return {
     local foreground_dark   = '#d4a866'
     local foreground_light  = '#ead6b6'
 
-    local blue              = '#97b3c9'
+    local blue              = '#adc1d1'
     local blue_dark         = '#759ab8'
     local blue_light        = '#b9ccda'
 
-    local green             = '#97C8A1'
+    local green             = '#97c8a1'
     local green_dark        = '#769c71'
     local green_light       = '#b0c6ad'
 
@@ -56,7 +56,7 @@ return {
     vim.api.nvim_set_hl(0, "DiagnosticWarn",              { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiffDelete",                  { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Directory",                   { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "Function",                    { fg = green                                     })
+    vim.api.nvim_set_hl(0, "Function",                    { fg = blue                                     })
     vim.api.nvim_set_hl(0, "Identifier",                  { fg = green                                     })
     vim.api.nvim_set_hl(0, "Normal",                      { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                 { fg = foreground                                })
