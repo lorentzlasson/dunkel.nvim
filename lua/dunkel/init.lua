@@ -7,8 +7,9 @@ return {
     local blue              = '#adc1d1'
     local foreground        = '#e5c79a'
     local gray              = '#909090'
-    local green             = '#97c8a1'
-    local magenta           = '#cb97ac'
+    local green             = '#9DC29D'
+    local magenta           = '#C7A9B5'
+    local pink              = '#DDC5CA'
     local red               = '#df978e'
     local white             = '#bebebe'
 
@@ -24,8 +25,8 @@ return {
     vim.api.nvim_set_hl(0, "DiagnosticWarn",              { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiffDelete",                  { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Directory",                   { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "Function",                    { fg = blue                                      })
-    vim.api.nvim_set_hl(0, "Identifier",                  { fg = green                                     })
+    vim.api.nvim_set_hl(0, "Function",                    { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "Identifier",                  { fg = pink                                      })
     vim.api.nvim_set_hl(0, "Normal",                      { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                 { fg = foreground                                })
     vim.api.nvim_set_hl(0, "PreProc",                     { fg = red                                       })
@@ -37,7 +38,7 @@ return {
     vim.api.nvim_set_hl(0, "String",                      { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Title",                       { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Todo",                        { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "Type",                        { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "Type",                        { fg = green                                     })
     vim.api.nvim_set_hl(0, "WarningMsg",                  { fg = foreground                                })
     vim.api.nvim_set_hl(0, 'FloatBorder',                 { fg = gray                                      })
 
