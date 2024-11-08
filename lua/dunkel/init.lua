@@ -5,13 +5,12 @@ return {
     vim.cmd [[ set background=dark ]]
 
     local blue              = '#adc1d1'
-    local foreground        = '#e1bf94'
+    local foreground        = '#e5c79a'
     local gray              = '#909090'
     local green             = '#97c8a1'
     local magenta           = '#cb97ac'
     local red               = '#df978e'
     local white             = '#bebebe'
-    --local white             = '#ADC1D1'
 
     local search_foreground = '#eeeeee'
     local search_background = '#484848'
