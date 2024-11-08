@@ -45,6 +45,7 @@ return {
     vim.api.nvim_set_hl(0, "@function.call.sql",          { fg = green                                     })
     vim.api.nvim_set_hl(0, "@lsp.mod.defaultLibrary.lua", { fg = red                                       })
     vim.api.nvim_set_hl(0, "@module.go",                  { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "@property.toml",              { fg = red                                       })
     vim.api.nvim_set_hl(0, "@variable",                   { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@variable.member.go",         { fg = blue                                      })
 
