@@ -1,18 +1,17 @@
 return {
   load = function()
-    vim.cmd [[ hi clear ]]
+    vim.cmd [[ hi clear            ]]
     vim.cmd [[ colorscheme default ]]
     vim.cmd [[ set background=dark ]]
 
-    local background        = '#282828'
     local blue              = '#adc1d1'
     local foreground        = '#e5c79a'
     local gray              = '#909090'
     local green             = '#9dc29d'
     local magenta           = '#c7a9b5'
-    local pink              = '#ddc5ca'
     local red               = '#df978e'
-    local white             = '#bebebe'
+    local white             = '#C4C4C4'
+    local yellow            = '#dfc9a4'
 
     local search_foreground = '#eeeeee'
     local search_background = '#484848'
@@ -24,7 +23,7 @@ return {
     vim.api.nvim_set_hl(0, "DiagnosticHint",                     { fg = gray                                      })
     vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = foreground                                })
     vim.api.nvim_set_hl(0, "DiagnosticOk",                       { fg = green                                     })
-    vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = red                                       })
+    vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = yellow                                    })
     vim.api.nvim_set_hl(0, "DiffDelete",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Directory",                          { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Error",                              { fg = red, bg = 'bg'                            })
@@ -38,7 +37,7 @@ return {
     vim.api.nvim_set_hl(0, "Special",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "Statement",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "StatusLine",                         { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "String",                             { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "String",                             { fg = yellow                                    })
     vim.api.nvim_set_hl(0, "Title",                              { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Todo",                               { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Type",                               { fg = green                                     })
@@ -47,6 +46,7 @@ return {
 
     vim.api.nvim_set_hl(0, "@_label",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "@_url",                              { fg = blue                                      })
+    vim.api.nvim_set_hl(0, "@constructor.lua",                   { fg = white                                     })
     vim.api.nvim_set_hl(0, "@function.call.bash",                { fg = green                                     })
     vim.api.nvim_set_hl(0, "@function.call.sql",                 { fg = green                                     })
     vim.api.nvim_set_hl(0, "@function.make",                     { fg = red                                       })
