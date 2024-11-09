@@ -29,7 +29,7 @@ return {
     vim.api.nvim_set_hl(0, "Directory",                          { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Error",                              { fg = red, bg = 'bg'                            })
     vim.api.nvim_set_hl(0, "Function",                           { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "Identifier",                         { fg = pink                                      })
+    vim.api.nvim_set_hl(0, "Identifier",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Normal",                             { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                        { fg = foreground                                })
     vim.api.nvim_set_hl(0, "PreProc",                            { fg = blue                                      })
