@@ -10,12 +10,15 @@ return {
     local green             = '#9dc29d'
     local magenta           = '#c7a9b5'
     local red               = '#df978e'
+    local teal              = '#9fc1b1'
     local white             = '#C4C4C4'
     local yellow            = '#dfc9a4'
 
     local search_foreground = '#eeeeee'
     local search_background = '#484848'
 
+    vim.api.nvim_set_hl(0, "Added",                              { bg = teal                                      })
+    vim.api.nvim_set_hl(0, "Changed",                            { bg = teal                                      })
     vim.api.nvim_set_hl(0, "Comment",                            { fg = gray                                      })
     vim.api.nvim_set_hl(0, "Constant",                           { fg = red                                       })
     vim.api.nvim_set_hl(0, "CurSearch",                          { bg = search_background                         })
