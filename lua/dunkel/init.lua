@@ -22,6 +22,7 @@ return {
     vim.api.nvim_set_hl(0, "Delimiter",                          { fg = white                                     })
     vim.api.nvim_set_hl(0, "DiagnosticHint",                     { fg = gray                                      })
     vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "DiagnosticOk",                       { fg = green                                     })
     vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiffDelete",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Directory",                          { fg = foreground                                })
