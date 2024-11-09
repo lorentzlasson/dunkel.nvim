@@ -47,7 +47,9 @@ return {
 
     vim.api.nvim_set_hl(0, "@_label",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "@_url",                              { fg = blue                                      })
+    vim.api.nvim_set_hl(0, "@function.call.bash",                { fg = green                                     })
     vim.api.nvim_set_hl(0, "@function.call.sql",                 { fg = green                                     })
+    vim.api.nvim_set_hl(0, "@function.make",                     { fg = red                                       })
     vim.api.nvim_set_hl(0, "@lsp.mod.defaultLibrary.lua",        { fg = red                                       })
     vim.api.nvim_set_hl(0, "@lsp.mod.defaultLibrary.lua",        { fg = red                                       })
     vim.api.nvim_set_hl(0, "@markup.heading.1.markdown",         { fg = red                                       })
