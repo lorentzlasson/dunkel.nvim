@@ -4,6 +4,7 @@ return {
     vim.cmd [[ colorscheme default ]]
     vim.cmd [[ set background=dark ]]
 
+    local background_dark   = '#242424'
     local blue              = '#adc1d1'
     local foreground        = '#e5c79a'
     local gray              = '#909090'
@@ -17,7 +18,7 @@ return {
     local search_foreground = '#eeeeee'
     local search_background = '#484848'
 
-    vim.api.nvim_set_hl(0, "Added",                              { bg = teal                                      })
+    vim.api.nvim_set_hl(0, "Added",                              { fg = green                                     })
     vim.api.nvim_set_hl(0, "Changed",                            { bg = teal                                      })
     vim.api.nvim_set_hl(0, "Comment",                            { fg = gray                                      })
     vim.api.nvim_set_hl(0, "Constant",                           { fg = red                                       })
@@ -27,11 +28,16 @@ return {
     vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = foreground                                })
     vim.api.nvim_set_hl(0, "DiagnosticOk",                       { fg = green                                     })
     vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = yellow                                    })
-    vim.api.nvim_set_hl(0, "DiffDelete",                         { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "DiffAdd",                            { fg = green, bg = background_dark               })
+    vim.api.nvim_set_hl(0, "DiffChange",                         { fg = magenta, bg = background_dark             })
+    vim.api.nvim_set_hl(0, "DiffDelete",                         { fg = red, bg = background_dark                 })
+    vim.api.nvim_set_hl(0, "DiffText",                           { fg = yellow, bg = background_dark              })
     vim.api.nvim_set_hl(0, "Directory",                          { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Error",                              { fg = red, bg = 'bg'                            })
     vim.api.nvim_set_hl(0, "Function",                           { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Identifier",                         { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "ModeMsg",                            { fg = teal                                      })
+    vim.api.nvim_set_hl(0, "MoreMsg",                            { fg = blue                                      })
     vim.api.nvim_set_hl(0, "Normal",                             { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                        { fg = foreground                                })
     vim.api.nvim_set_hl(0, "PreProc",                            { fg = blue                                      })
