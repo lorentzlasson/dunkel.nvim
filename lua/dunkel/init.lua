@@ -47,7 +47,7 @@ return {
     vim.api.nvim_set_hl(0, "Special",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "Statement",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "StatusLine",                         { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "String",                             { fg = yellow                                    })
+    vim.api.nvim_set_hl(0, "String",                             { fg = white                                     })
     vim.api.nvim_set_hl(0, "Title",                              { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Todo",                               { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Type",                               { fg = green                                     })
@@ -68,6 +68,7 @@ return {
     vim.api.nvim_set_hl(0, "@markup.link.markdown_inline",       { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@module.go",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "@property.toml",                     { fg = red                                       })
+    vim.api.nvim_set_hl(0, "@type.css",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "@variable",                          { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@variable.member.go",                { fg = blue                                      })
 
