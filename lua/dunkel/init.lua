@@ -11,15 +11,15 @@ return {
     local green             = '#9dc29d'
     local magenta           = '#c7a9b5'
     local red               = '#df978e'
-    local teal              = '#9fc1b1'
-    local white             = '#C4C4C4'
+    local teal              = '#95cbb7'
+    local white             = '#c4c4c4'
     local yellow            = '#dfc9a4'
 
     local search_foreground = '#eeeeee'
     local search_background = '#484848'
 
     vim.api.nvim_set_hl(0, "Added",                              { fg = green                                     })
-    vim.api.nvim_set_hl(0, "Changed",                            { bg = teal                                      })
+    vim.api.nvim_set_hl(0, "Changed",                            { fg = teal                                      })
     vim.api.nvim_set_hl(0, "Comment",                            { fg = gray                                      })
     vim.api.nvim_set_hl(0, "Constant",                           { fg = red                                       })
     vim.api.nvim_set_hl(0, "CurSearch",                          { bg = search_background                         })
@@ -36,12 +36,13 @@ return {
     vim.api.nvim_set_hl(0, "Error",                              { fg = red, bg = 'bg'                            })
     vim.api.nvim_set_hl(0, "Function",                           { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Identifier",                         { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "ModeMsg",                            { fg = teal                                      })
+    vim.api.nvim_set_hl(0, "ModeMsg",                            { fg = blue                                      })
     vim.api.nvim_set_hl(0, "MoreMsg",                            { fg = blue                                      })
     vim.api.nvim_set_hl(0, "Normal",                             { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                        { fg = foreground                                })
     vim.api.nvim_set_hl(0, "PreProc",                            { fg = blue                                      })
     vim.api.nvim_set_hl(0, "Question",                           { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "QuickFixLine",                       { fg = red                                       })
     vim.api.nvim_set_hl(0, "Search",                             { fg = search_foreground, bg = search_background })
     vim.api.nvim_set_hl(0, "Special",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "Statement",                          { fg = red                                       })
