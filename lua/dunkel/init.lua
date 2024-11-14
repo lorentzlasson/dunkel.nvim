@@ -11,8 +11,8 @@ return {
     local green             = '#9dc29d'
     local magenta           = '#c7a9b5'
     local red               = '#df978e'
-    local teal              = '#95cbb7'
-    local white             = '#c4c4c4'
+    local teal              = '#a8c7bf'
+    local white             = '#d4d0c4'
     local yellow            = '#dfc9a4'
 
     local search_foreground = '#eeeeee'
