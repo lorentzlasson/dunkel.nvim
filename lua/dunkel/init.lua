@@ -56,7 +56,6 @@ return {
 
     vim.api.nvim_set_hl(0, "@_label",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "@_url",                              { fg = blue                                      })
-    vim.api.nvim_set_hl(0, "@constructor.lua",                   { fg = white                                     })
     vim.api.nvim_set_hl(0, "@function.call.bash",                { fg = green                                     })
     vim.api.nvim_set_hl(0, "@function.call.sql",                 { fg = green                                     })
     vim.api.nvim_set_hl(0, "@function.make",                     { fg = red                                       })
@@ -67,7 +66,6 @@ return {
     vim.api.nvim_set_hl(0, "@markup.link.label.markdown_inline", { fg = green                                     })
     vim.api.nvim_set_hl(0, "@markup.link.markdown_inline",       { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@module.go",                         { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "@property.toml",                     { fg = red                                       })
     vim.api.nvim_set_hl(0, "@type.css",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "@variable",                          { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@variable.member.go",                { fg = blue                                      })
