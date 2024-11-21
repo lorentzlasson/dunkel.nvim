@@ -8,7 +8,7 @@ return {
     local foreground        = '#dfc6a0'
     local gray              = '#909090'
     local green             = '#acc29d'
-    local magenta           = '#cfb4c6'
+    local magenta           = '#c3a2b8'
     local red               = '#df978e'
     local teal              = '#a8c7bf'
     local white             = '#c9c4b5'
@@ -20,7 +20,7 @@ return {
     vim.api.nvim_set_hl(0, "Added",                              { fg = green                                     })
     vim.api.nvim_set_hl(0, "Changed",                            { fg = teal                                      })
     vim.api.nvim_set_hl(0, "Comment",                            { fg = gray                                      })
-    vim.api.nvim_set_hl(0, "Constant",                           { fg = red                                       })
+    vim.api.nvim_set_hl(0, "Constant",                           { fg = magenta                                   })
     vim.api.nvim_set_hl(0, "CurSearch",                          { bg = search_background                         })
     vim.api.nvim_set_hl(0, "Delimiter",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiagnosticHint",                     { fg = gray                                      })
