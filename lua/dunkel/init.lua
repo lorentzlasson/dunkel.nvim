@@ -4,40 +4,36 @@ return {
     vim.cmd [[ colorscheme default ]]
     vim.cmd [[ set background=dark ]]
 
-    local background_dark   = '#242424'
-    --local blue              = '#adc1d1'
-    local blue              = '#B4CBC7'
-    --local foreground        = '#e5c79a'
-    local foreground        = '#DFC6A0'
+    local blue              = '#b4cbc7'
+    local foreground        = '#dfc6a0'
     local gray              = '#909090'
-    --local green             = '#9dc29d'
-    local green             = '#ACC29D'
-    local magenta           = '#c7a9b5'
+    local green             = '#acc29d'
+    local magenta           = '#cfb4c6'
     local red               = '#df978e'
     local teal              = '#a8c7bf'
-    local white             = '#d4d0c4'
+    local white             = '#c9c4b5'
     local yellow            = '#dfc9a4'
 
-    local search_foreground = '#eeeeee'
     local search_background = '#484848'
+    local search_foreground = '#eeeeee'
 
     vim.api.nvim_set_hl(0, "Added",                              { fg = green                                     })
     vim.api.nvim_set_hl(0, "Changed",                            { fg = teal                                      })
     vim.api.nvim_set_hl(0, "Comment",                            { fg = gray                                      })
     vim.api.nvim_set_hl(0, "Constant",                           { fg = red                                       })
     vim.api.nvim_set_hl(0, "CurSearch",                          { bg = search_background                         })
-    vim.api.nvim_set_hl(0, "Delimiter",                          { fg = white                                     })
+    vim.api.nvim_set_hl(0, "Delimiter",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiagnosticHint",                     { fg = gray                                      })
     vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = foreground                                })
     vim.api.nvim_set_hl(0, "DiagnosticOk",                       { fg = green                                     })
     vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = yellow                                    })
-    vim.api.nvim_set_hl(0, "DiffAdd",                            { fg = green, bg = background_dark               })
-    vim.api.nvim_set_hl(0, "DiffChange",                         { fg = magenta, bg = background_dark             })
-    vim.api.nvim_set_hl(0, "DiffDelete",                         { fg = red, bg = background_dark                 })
-    vim.api.nvim_set_hl(0, "DiffText",                           { fg = yellow, bg = background_dark              })
+    vim.api.nvim_set_hl(0, "DiffAdd",                            { bg = '#3f4639'                                 })
+    vim.api.nvim_set_hl(0, "DiffChange",                         { bg = '#394644'                                 })
+    vim.api.nvim_set_hl(0, "DiffDelete",                         { bg = '#463939'                                 })
+    vim.api.nvim_set_hl(0, "DiffText",                           { fg = magenta, bg = '#394644'                   })
     vim.api.nvim_set_hl(0, "Directory",                          { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Error",                              { fg = red, bg = 'bg'                            })
-    vim.api.nvim_set_hl(0, "Function",                           { fg = blue })
+    vim.api.nvim_set_hl(0, "Function",                           { fg = blue                                      })
     vim.api.nvim_set_hl(0, "Identifier",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "ModeMsg",                            { fg = blue                                      })
     vim.api.nvim_set_hl(0, "MoreMsg",                            { fg = blue                                      })
@@ -50,11 +46,10 @@ return {
     vim.api.nvim_set_hl(0, "Special",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "Statement",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "StatusLine",                         { fg = foreground                                })
-    --vim.api.nvim_set_hl(0, "String",                             { fg = white                                     })
-    vim.api.nvim_set_hl(0, "String",                             { fg = yellow })
+    vim.api.nvim_set_hl(0, "String",                             { fg = white                                     })
     vim.api.nvim_set_hl(0, "Title",                              { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Todo",                               { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "Type",                               { fg = green })
+    vim.api.nvim_set_hl(0, "Type",                               { fg = green                                     })
     vim.api.nvim_set_hl(0, "WarningMsg",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, 'FloatBorder',                        { fg = gray                                      })
 
@@ -70,7 +65,7 @@ return {
     vim.api.nvim_set_hl(0, "@markup.link.markdown_inline",       { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@module.go",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "@type.css",                          { fg = red                                       })
-    vim.api.nvim_set_hl(0, "@variable",                          { fg = foreground })
+    vim.api.nvim_set_hl(0, "@variable",                          { fg = foreground                                })
     vim.api.nvim_set_hl(0, "@variable.member.go",                { fg = blue                                      })
 
     vim.api.nvim_set_hl(0, "GitGutterAdd",                       { fg = green                                     })
