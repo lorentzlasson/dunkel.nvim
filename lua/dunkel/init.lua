@@ -4,6 +4,7 @@ return {
     vim.cmd [[ colorscheme default ]]
     vim.cmd [[ set background=dark ]]
 
+    local background        = '#282828'
     local blue              = '#b4cbc7'
     local foreground        = '#dfc6a0'
     local gray              = '#909090'
@@ -23,14 +24,30 @@ return {
     vim.api.nvim_set_hl(0, "Constant",                           { fg = magenta                                   })
     vim.api.nvim_set_hl(0, "CurSearch",                          { bg = search_background                         })
     vim.api.nvim_set_hl(0, "Delimiter",                          { fg = red                                       })
+
+    vim.api.nvim_set_hl(0, "DiagnosticError",                    { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiagnosticHint",                     { fg = gray                                      })
-    vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = blue                                      })
     vim.api.nvim_set_hl(0, "DiagnosticOk",                       { fg = green                                     })
-    vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = yellow                                    })
+    vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = foreground,                               })
+
+    vim.api.nvim_set_hl(0, "DiagnosticSignError",                { fg = red                                       })
+    vim.api.nvim_set_hl(0, "DiagnosticSignHint",                 { fg = gray                                      })
+    vim.api.nvim_set_hl(0, "DiagnosticSignInfo",                 { fg = blue                                      })
+    vim.api.nvim_set_hl(0, "DiagnosticSignOk",                   { fg = green                                     })
+    vim.api.nvim_set_hl(0, "DiagnosticSignWarn",                 { fg = foreground                                })
+
+    vim.api.nvim_set_hl(0, "DiagnosticUnderlineError",           { sp = background, underline = false             })
+    vim.api.nvim_set_hl(0, "DiagnosticUnderlineHint",            { sp = background, underline = false             })
+    vim.api.nvim_set_hl(0, "DiagnosticUnderlineInfo",            { sp = background, underline = false             })
+    vim.api.nvim_set_hl(0, "DiagnosticUnderlineOk",              { sp = background, underline = false             })
+    vim.api.nvim_set_hl(0, "DiagnosticUnderlineWarn",            { sp = background, underline = false             })
+
     vim.api.nvim_set_hl(0, "DiffAdd",                            { bg = '#3f4639'                                 })
     vim.api.nvim_set_hl(0, "DiffChange",                         { bg = '#394644'                                 })
     vim.api.nvim_set_hl(0, "DiffDelete",                         { bg = '#463939'                                 })
     vim.api.nvim_set_hl(0, "DiffText",                           { fg = magenta, bg = '#394644'                   })
+
     vim.api.nvim_set_hl(0, "Directory",                          { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Error",                              { fg = red, bg = 'bg'                            })
     vim.api.nvim_set_hl(0, "Function",                           { fg = blue                                      })
@@ -59,10 +76,12 @@ return {
     vim.api.nvim_set_hl(0, "@function.call.sql",                 { fg = green                                     })
     vim.api.nvim_set_hl(0, "@function.make",                     { fg = red                                       })
     vim.api.nvim_set_hl(0, "@lsp.mod.defaultLibrary.lua",        { fg = red                                       })
+
     vim.api.nvim_set_hl(0, "@markup.heading.1.markdown",         { fg = red                                       })
     vim.api.nvim_set_hl(0, "@markup.heading.2.markdown",         { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@markup.link.label.markdown_inline", { fg = green                                     })
     vim.api.nvim_set_hl(0, "@markup.link.markdown_inline",       { fg = blue                                      })
+
     vim.api.nvim_set_hl(0, "@module.go",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "@type.css",                          { fg = red                                       })
     vim.api.nvim_set_hl(0, "@variable",                          { fg = foreground                                })
