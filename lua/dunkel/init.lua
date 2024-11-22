@@ -21,19 +21,19 @@ return {
     vim.api.nvim_set_hl(0, "Added",                              { fg = green                                     })
     vim.api.nvim_set_hl(0, "Changed",                            { fg = teal                                      })
     vim.api.nvim_set_hl(0, "Comment",                            { fg = gray                                      })
-    vim.api.nvim_set_hl(0, "Constant",                           { fg = red                                       })
+    vim.api.nvim_set_hl(0, "Constant",                           { fg = white                                     })
     vim.api.nvim_set_hl(0, "CurSearch",                          { bg = search_background                         })
     vim.api.nvim_set_hl(0, "Delimiter",                          { fg = red                                       })
 
     vim.api.nvim_set_hl(0, "DiagnosticError",                    { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiagnosticHint",                     { fg = gray                                      })
-    vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = magenta                                   })
+    vim.api.nvim_set_hl(0, "DiagnosticInfo",                     { fg = white                                     })
     vim.api.nvim_set_hl(0, "DiagnosticOk",                       { fg = green                                     })
     vim.api.nvim_set_hl(0, "DiagnosticWarn",                     { fg = foreground,                               })
 
     vim.api.nvim_set_hl(0, "DiagnosticSignError",                { fg = red                                       })
     vim.api.nvim_set_hl(0, "DiagnosticSignHint",                 { fg = gray                                      })
-    vim.api.nvim_set_hl(0, "DiagnosticSignInfo",                 { fg = blue                                      })
+    vim.api.nvim_set_hl(0, "DiagnosticSignInfo",                 { fg = white                                     })
     vim.api.nvim_set_hl(0, "DiagnosticSignOk",                   { fg = green                                     })
     vim.api.nvim_set_hl(0, "DiagnosticSignWarn",                 { fg = foreground                                })
 
@@ -52,8 +52,8 @@ return {
     vim.api.nvim_set_hl(0, "Error",                              { fg = red, bg = 'bg'                            })
     vim.api.nvim_set_hl(0, "Function",                           { fg = green                                     })
     vim.api.nvim_set_hl(0, "Identifier",                         { fg = foreground                                })
-    vim.api.nvim_set_hl(0, "ModeMsg",                            { fg = magenta                                   })
-    vim.api.nvim_set_hl(0, "MoreMsg",                            { fg = magenta                                   })
+    vim.api.nvim_set_hl(0, "ModeMsg",                            { fg = white                                     })
+    vim.api.nvim_set_hl(0, "MoreMsg",                            { fg = white                                     })
     vim.api.nvim_set_hl(0, "Normal",                             { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                        { fg = foreground                                })
     vim.api.nvim_set_hl(0, "PreProc",                            { fg = red                                       })
@@ -70,7 +70,7 @@ return {
     vim.api.nvim_set_hl(0, "WarningMsg",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, 'FloatBorder',                        { fg = gray                                      })
 
-    vim.api.nvim_set_hl(0, "@_label",                            { fg = red                                       })
+    vim.api.nvim_set_hl(0, "@_label",                            { fg = blue                                      })
     vim.api.nvim_set_hl(0, "@_url",                              { fg = magenta                                   })
     vim.api.nvim_set_hl(0, "@function.call.bash",                { fg = green                                     })
     vim.api.nvim_set_hl(0, "@function.call.sql",                 { fg = green                                     })
@@ -79,7 +79,7 @@ return {
     vim.api.nvim_set_hl(0, "@lsp.type.enumMember.rust",          { fg = foreground })
 
     vim.api.nvim_set_hl(0, "@markup.heading.1.markdown",         { fg = red                                       })
-    vim.api.nvim_set_hl(0, "@markup.heading.2.markdown",         { fg = magenta                                   })
+    vim.api.nvim_set_hl(0, "@markup.heading.2.markdown",         { fg = green                                     })
     vim.api.nvim_set_hl(0, "@markup.link.label.markdown_inline", { fg = green                                     })
     vim.api.nvim_set_hl(0, "@markup.link.markdown_inline",       { fg = magenta                                   })
 
