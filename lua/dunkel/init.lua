@@ -4,7 +4,7 @@ return {
     vim.cmd [[ colorscheme default ]]
     vim.cmd [[ set background=dark ]]
 
-    local background        = '#252525'
+    local background        = '#282828'
     local blue              = '#b7c0c8'
     local foreground        = '#dfc6a0'
     local gray              = '#909090'
