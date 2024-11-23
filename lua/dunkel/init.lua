@@ -56,6 +56,7 @@ return {
     vim.api.nvim_set_hl(0, "MoreMsg",                            { fg = white                                     })
     vim.api.nvim_set_hl(0, "Normal",                             { fg = foreground                                })
     vim.api.nvim_set_hl(0, "NormalFloat",                        { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "Operator",                           { fg = white                                     })
     vim.api.nvim_set_hl(0, "PreProc",                            { fg = red                                       })
     vim.api.nvim_set_hl(0, "Question",                           { fg = foreground                                })
     vim.api.nvim_set_hl(0, "QuickFixLine",                       { fg = red                                       })
