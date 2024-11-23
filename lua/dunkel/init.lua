@@ -4,7 +4,7 @@ return {
     vim.cmd [[ colorscheme default ]]
     vim.cmd [[ set background=dark ]]
 
-    local background        = '#282828'
+    local background        = '#252525'
     local blue              = '#b7c0c8'
     local foreground        = '#dfc6a0'
     local gray              = '#909090'
@@ -54,7 +54,7 @@ return {
     vim.api.nvim_set_hl(0, "Identifier",                         { fg = foreground                                })
     vim.api.nvim_set_hl(0, "ModeMsg",                            { fg = white                                     })
     vim.api.nvim_set_hl(0, "MoreMsg",                            { fg = white                                     })
-    vim.api.nvim_set_hl(0, "Normal",                             { fg = foreground                                })
+    vim.api.nvim_set_hl(0, "Normal",                             { fg = foreground, bg = background               })
     vim.api.nvim_set_hl(0, "NormalFloat",                        { fg = foreground                                })
     vim.api.nvim_set_hl(0, "Operator",                           { fg = white                                     })
     vim.api.nvim_set_hl(0, "PreProc",                            { fg = red                                       })
