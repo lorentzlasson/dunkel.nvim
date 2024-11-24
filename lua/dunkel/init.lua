@@ -84,7 +84,8 @@ return {
     hi('DiffText', { bg = '#394644', bold = true })
 
     hi('Directory', { fg = dunkel.theme.foreground })
-    hi('Error', { fg = dunkel.theme.red, bg = 'bg' })
+    hi('Error', { fg = dunkel.theme.red })
+    hi('ErrorMsg', { fg = dunkel.theme.red })
     hi('Function', { fg = dunkel.theme.green })
     hi('Identifier', { fg = dunkel.theme.foreground })
     hi('ModeMsg', { fg = dunkel.theme.white })
