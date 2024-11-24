@@ -55,6 +55,7 @@ return {
     hi('Added', { fg = dunkel.theme.green })
     hi('Changed', { fg = dunkel.theme.teal })
     hi('Comment', { fg = dunkel.theme.gray })
+    hi('Conceal', { fg = dunkel.theme.white_bright, bg = dunkel.theme.background_bright })
     hi('Constant', { fg = dunkel.theme.white })
     hi('CurSearch', { bg = dunkel.theme.search_background })
     hi('Delimiter', { fg = dunkel.theme.red })
@@ -133,7 +134,6 @@ return {
     if dunkel.options.on_post ~= nil then
       dunkel.options.on_post(dunkel.theme)
     end
-    
   end,
 
   setup = function(options)
