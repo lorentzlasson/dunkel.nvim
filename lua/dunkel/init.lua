@@ -16,6 +16,8 @@ local dunkel = {
 
 dunkel.default_options = {
   palette = palette,
+  theme = {},
+  on_post = nil,
 }
 
 dunkel.options = vim.deepcopy(dunkel.default_options)
@@ -24,14 +26,14 @@ return {
   load = function()
     vim.cmd.highlight('clear')
 
-    -- TODO: 
+    -- TODO:
     --  Think about introducing a 'light' theme and not setting this
     --  and leaving it up to the user
     vim.o.background = 'dark'
-    
+
     vim.g.colors_name = dunkel.name
 
-    dunkel.theme = {
+    local theme = {
       background        = dunkel.options.palette.background,
       background_bright = dunkel.options.palette.background_bright,
       blue              = dunkel.options.palette.blue,
@@ -45,9 +47,10 @@ return {
       white_bright      = dunkel.options.palette.white_bright,
       yellow            = dunkel.options.palette.yellow,
     }
+    theme.search_background = theme.background_bright
+    theme.search_foreground = theme.white_bright
 
-    dunkel.theme.search_background = dunkel.theme.background_bright
-    dunkel.theme.search_foreground = dunkel.theme.white_bright
+    dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
 
     hi('Added', { fg = dunkel.theme.green })
     hi('Changed', { fg = dunkel.theme.teal })
@@ -126,6 +129,11 @@ return {
 
     hi('NvimTreeFolderIcon', { fg = dunkel.theme.blue })
     hi('NvimTreeGitDirtyIcon', { fg = dunkel.theme.magenta })
+
+    if dunkel.options.on_post ~= nil then
+      dunkel.options.on_post(dunkel.theme)
+    end
+    
   end,
 
   setup = function(options)
