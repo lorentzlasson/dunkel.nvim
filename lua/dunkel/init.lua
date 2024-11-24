@@ -102,9 +102,10 @@ return {
     vim.api.nvim_set_hl(0, '@markup.link.label.markdown_inline', { fg = dunkel.theme.blue })
     vim.api.nvim_set_hl(0, '@markup.link.markdown_inline', { fg = dunkel.theme.magenta })
 
-    vim.api.nvim_set_hl(0, '@module.go', { fg = dunkel.themeforeground })
-    vim.api.nvim_set_hl(0, '@type.css', { fg = dunkel.themered })
-    vim.api.nvim_set_hl(0, '@variable', { fg = dunkel.themeforeground })
+    vim.api.nvim_set_hl(0, '@module.go', { fg = dunkel.theme.foreground })
+    vim.api.nvim_set_hl(0, '@lsp.typemod.variable.global.lua', { fg = dunkel.theme.red })
+    vim.api.nvim_set_hl(0, '@type.css', { fg = dunkel.theme.red })
+    vim.api.nvim_set_hl(0, '@variable', { fg = dunkel.theme.foreground })
 
     vim.api.nvim_set_hl(0, 'GitGutterAdd', { fg = dunkel.theme.green })
     vim.api.nvim_set_hl(0, 'GitGutterChange', { fg = dunkel.theme.magenta })
