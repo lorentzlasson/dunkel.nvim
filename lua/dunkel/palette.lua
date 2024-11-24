@@ -1,0 +1,15 @@
+return {
+  background        = '#282828',
+  background_bright = '#484848',
+  background_dark   = '#212121',
+  blue              = '#b7c0c8',
+  foreground        = '#dfc6a0',
+  gray              = '#909090',
+  green             = '#acc29d',
+  magenta           = '#c9b1c1',
+  red               = '#df978e',
+  teal              = '#a8c7bf',
+  white             = '#c9c4b5',
+  white_bright      = '#eeeeee',
+  yellow            = '#dfc9a4',
+}
