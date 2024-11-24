@@ -46,7 +46,7 @@ return {
     vim.api.nvim_set_hl(0, 'DiffAdd',                            { bg = '#3f4639'                                 })
     vim.api.nvim_set_hl(0, 'DiffChange',                         { bg = '#394644'                                 })
     vim.api.nvim_set_hl(0, 'DiffDelete',                         { bg = '#463939'                                 })
-    vim.api.nvim_set_hl(0, 'DiffText',                           { fg = magenta, bg = '#394644'                   })
+    vim.api.nvim_set_hl(0, 'DiffText',                           { bg = '#394644', bold = true                    })
 
     vim.api.nvim_set_hl(0, 'Directory',                          { fg = foreground                                })
     vim.api.nvim_set_hl(0, 'Error',                              { fg = red, bg = 'bg'                            })
