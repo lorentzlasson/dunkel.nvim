@@ -53,7 +53,7 @@ return {
     dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
 
     hi('Added', { fg = dunkel.theme.green })
-    hi('Changed', { fg = dunkel.theme.teal })
+    hi('Changed', { fg = dunkel.theme.blue })
     hi('Comment', { fg = dunkel.theme.gray })
     hi('Conceal', { fg = dunkel.theme.white_bright, bg = dunkel.theme.background_bright })
     hi('Constant', { fg = dunkel.theme.white })
@@ -96,6 +96,7 @@ return {
     hi('PreProc', { fg = dunkel.theme.red })
     hi('Question', { fg = dunkel.theme.foreground })
     hi('QuickFixLine', { fg = dunkel.theme.red })
+    hi('Removed', { fg = dunkel.theme.red })
     hi('Search', { fg = dunkel.theme.search_foreground, bg = dunkel.theme.search_background })
     hi('Special', { fg = dunkel.theme.red })
     hi('Statement', { fg = dunkel.theme.red })
