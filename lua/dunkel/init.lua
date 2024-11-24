@@ -8,7 +8,7 @@ dunkel.default_options = {
   palette = palette,
 }
 
-dunkel.options = vim.deep_copy(dunkel.default_options)
+dunkel.options = vim.deepcopy(dunkel.default_options)
 
 return {
   load = function()
