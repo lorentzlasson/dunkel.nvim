@@ -1,8 +1,9 @@
 return {
   load = function()
     vim.cmd [[ hi clear            ]]
-    vim.cmd [[ colorscheme default ]]
     vim.cmd [[ set background=dark ]]
+
+    vim.g.colors_name = 'dunkel'
 
     local background        = '#282828'
     local blue              = '#b7c0c8'
