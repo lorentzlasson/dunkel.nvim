@@ -12,10 +12,10 @@ dunkel.options = vim.deepcopy(dunkel.default_options)
 
 return {
   load = function()
-    vim.cmd.highlight('clear')
-    vim.cmd [[ set background=dark ]]
-
     vim.g.colors_name = dunkel.name
+
+    vim.cmd.highlight('clear')
+    vim.o.background = 'dark'
 
     dunkel.theme = {
       background        = dunkel.options.palette.background,
