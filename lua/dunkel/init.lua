@@ -22,10 +22,14 @@ dunkel.options = vim.deepcopy(dunkel.default_options)
 
 return {
   load = function()
-    vim.g.colors_name = dunkel.name
-
     vim.cmd.highlight('clear')
+
+    -- TODO: 
+    --  Think about introducing a 'light' theme and not setting this
+    --  and leaving it up to the user
     vim.o.background = 'dark'
+    
+    vim.g.colors_name = dunkel.name
 
     dunkel.theme = {
       background        = dunkel.options.palette.background,
