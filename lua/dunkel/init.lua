@@ -72,12 +72,6 @@ return {
     hi('DiagnosticSignOk', { fg = dunkel.theme.green })
     hi('DiagnosticSignWarn', { fg = dunkel.theme.foreground })
 
-    hi('DiagnosticUnderlineError', { sp = dunkel.theme.background, underline = false })
-    hi('DiagnosticUnderlineHint', { sp = dunkel.theme.background, underline = false })
-    hi('DiagnosticUnderlineInfo', { sp = dunkel.theme.background, underline = false })
-    hi('DiagnosticUnderlineOk', { sp = dunkel.theme.background, underline = false })
-    hi('DiagnosticUnderlineWarn', { sp = dunkel.theme.background, underline = false })
-
     hi('DiffAdd', { bg = '#3f4639' })
     hi('DiffChange', { bg = '#394644' })
     hi('DiffDelete', { bg = '#463939' })
