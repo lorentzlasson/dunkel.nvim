@@ -72,6 +72,7 @@ return {
     hi('DiagnosticSignOk', { fg = dunkel.theme.green })
     hi('DiagnosticSignWarn', { fg = dunkel.theme.foreground })
 
+    -- TODO: Investigate how other platforms, git(hub|lab), codeberg, etc, prefer to show this
     hi('DiffAdd', { bg = '#3f4639' })
     hi('DiffChange', { bg = '#394644' })
     hi('DiffDelete', { bg = '#463939' })
