@@ -34,18 +34,18 @@ return {
     vim.g.colors_name = dunkel.name
 
     local theme = {
-      background        = dunkel.options.palette.background,
-      background_bright = dunkel.options.palette.background_bright,
-      blue              = dunkel.options.palette.blue,
-      foreground        = dunkel.options.palette.foreground,
-      gray              = dunkel.options.palette.gray,
-      green             = dunkel.options.palette.green,
-      magenta           = dunkel.options.palette.magenta,
-      red               = dunkel.options.palette.red,
-      teal              = dunkel.options.palette.teal,
-      white             = dunkel.options.palette.white,
-      white_bright      = dunkel.options.palette.white_bright,
-      yellow            = dunkel.options.palette.yellow,
+      background        = dunkel.options.palette.background:rgb():hex(),
+      background_bright = dunkel.options.palette.background_light:rgb():hex(),
+      blue              = dunkel.options.palette.blue:rgb():hex(),
+      foreground        = dunkel.options.palette.foreground:rgb():hex(),
+      gray              = dunkel.options.palette.gray:rgb():hex(),
+      green             = dunkel.options.palette.green:rgb():hex(),
+      magenta           = dunkel.options.palette.magenta:rgb():hex(),
+      red               = dunkel.options.palette.red:rgb():hex(),
+      teal              = dunkel.options.palette.teal:rgb():hex(),
+      white             = dunkel.options.palette.white:rgb():hex(),
+      white_bright      = dunkel.options.palette.white_light:rgb():hex(),
+      yellow            = dunkel.options.palette.yellow:rgb():hex(),
     }
     theme.search_background = theme.background_bright
     theme.search_foreground = theme.white_bright
