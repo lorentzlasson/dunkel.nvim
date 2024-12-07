@@ -26,35 +26,51 @@ return {
 
     vim.cmd.highlight('clear')
 
-    -- TODO:
-    --  Think about introducing a 'light' theme and not setting this
-    --  and leaving it up to the user
-    vim.o.background = 'dark'
-
     if opts.kontrast then
       dunkel.name = 'dunkel-kontrast'
-      dunkel.options.palette = palette.kontrast
+      if vim.o.background == 'dark' then
+        dunkel.options.palette = palette.kontrast.dark
+      else
+        dunkel.options.palette = palette.kontrast.light
+      end
     else
       dunkel.name = 'dunkel'
-      dunkel.options.palette = palette.normal
+      if vim.o.background == 'dark' then
+        dunkel.options.palette = palette.normal.dark
+      else
+        dunkel.options.palette = palette.normal.light
+      end
     end
 
     vim.g.colors_name = dunkel.name
 
-    local theme = {
-      background       = dunkel.options.palette.background:rgb():hex(),
-      background_light = dunkel.options.palette.background_light:rgb():hex(),
-      foreground       = dunkel.options.palette.foreground:rgb():hex(),
-      gray             = dunkel.options.palette.gray:rgb():hex(),
-      green            = dunkel.options.palette.green:rgb():hex(),
-      orange           = dunkel.options.palette.orange:rgb():hex(),
-      red              = dunkel.options.palette.red:rgb():hex(),
-      white            = dunkel.options.palette.white:rgb():hex(),
-      white_light      = dunkel.options.palette.white_light:rgb():hex(),
-      yellow           = dunkel.options.palette.yellow:rgb():hex(),
-    }
-
-    dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
+    if vim.o.background == 'dark' then
+      local theme = {
+        background       = dunkel.options.palette.background:rgb():hex(),
+        background_light = dunkel.options.palette.background_light:rgb():hex(),
+        foreground       = dunkel.options.palette.foreground:rgb():hex(),
+        gray             = dunkel.options.palette.gray:rgb():hex(),
+        green            = dunkel.options.palette.green:rgb():hex(),
+        orange           = dunkel.options.palette.orange:rgb():hex(),
+        red              = dunkel.options.palette.red:rgb():hex(),
+        white            = dunkel.options.palette.white:rgb():hex(),
+        white_light      = dunkel.options.palette.white_light:rgb():hex(),
+      }
+      dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
+    else
+      local theme = {
+        background       = dunkel.options.palette.background:rgb():hex(),
+        background_light = dunkel.options.palette.background_dark:rgb():hex(),
+        foreground       = dunkel.options.palette.foreground:rgb():hex(),
+        gray             = dunkel.options.palette.gray:rgb():hex(),
+        green            = dunkel.options.palette.green:rgb():hex(),
+        orange           = dunkel.options.palette.orange:rgb():hex(),
+        red              = dunkel.options.palette.red:rgb():hex(),
+        white            = dunkel.options.palette.white:rgb():hex(),
+        white_light      = dunkel.options.palette.white_light:rgb():hex(),
+      }
+      dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
+    end
 
     hi('Added', { fg = dunkel.theme.green })
     hi('Changed', { fg = dunkel.theme.orange })
@@ -62,6 +78,9 @@ return {
     hi('Conceal', { fg = dunkel.theme.white_light, bg = dunkel.theme.background_light })
     hi('Constant', { fg = dunkel.theme.white })
     hi('CurSearch', { bg = dunkel.theme.background_light })
+    hi('CursorColumn', { bg = dunkel.theme.background_light })
+    hi('CursorLine', { bg = dunkel.theme.background_light })
+    hi('CursorLineNr', { fg = dunkel.theme.foreground })
     hi('Delimiter', { fg = dunkel.theme.red })
 
     hi('DiagnosticError', { fg = dunkel.theme.red })
@@ -85,8 +104,10 @@ return {
     hi('Directory', { fg = dunkel.theme.foreground })
     hi('Error', { fg = dunkel.theme.red })
     hi('ErrorMsg', { fg = dunkel.theme.red })
+    hi('FloatBorder', { fg = dunkel.theme.gray })
     hi('Function', { fg = dunkel.theme.green })
     hi('Identifier', { fg = dunkel.theme.foreground })
+    hi('LineNr', { fg = dunkel.theme.gray })
     hi('ModeMsg', { fg = dunkel.theme.white })
     hi('MoreMsg', { fg = dunkel.theme.white })
     hi('Normal', { fg = dunkel.theme.foreground, bg = dunkel.theme.background })
@@ -97,15 +118,17 @@ return {
     hi('QuickFixLine', { fg = dunkel.theme.red })
     hi('Removed', { fg = dunkel.theme.red })
     hi('Search', { fg = dunkel.theme.white_light, bg = dunkel.theme.background_light })
+    hi('SignColumn', { fg = dunkel.theme.gray })
     hi('Special', { fg = dunkel.theme.red })
     hi('Statement', { fg = dunkel.theme.red })
-    hi('StatusLine', { fg = dunkel.theme.foreground })
+    hi('StatusLine', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
+    hi('StatusLineNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
+    hi('StatusLineTermNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
     hi('String', { fg = dunkel.theme.white })
     hi('Title', { fg = dunkel.theme.foreground })
     hi('Todo', { fg = dunkel.theme.foreground })
     hi('Type', { fg = dunkel.theme.green })
     hi('WarningMsg', { fg = dunkel.theme.foreground })
-    hi('FloatBorder', { fg = dunkel.theme.gray })
 
     hi('@_label', { fg = dunkel.theme.orange })
     hi('@_url', { fg = dunkel.theme.orange })
