@@ -10,9 +10,7 @@ local hi = function(group, value)
   vim.api.nvim_set_hl(0, group, value)
 end
 
-local dunkel = {
-  name = 'dunkel'
-}
+local dunkel = {}
 
 dunkel.default_options = {
   palette = palette,
@@ -23,7 +21,9 @@ dunkel.default_options = {
 dunkel.options = vim.deepcopy(dunkel.default_options)
 
 return {
-  load = function()
+  load = function(opts)
+    opts = opts or { kontrast = false }
+
     vim.cmd.highlight('clear')
 
     -- TODO:
@@ -31,31 +31,39 @@ return {
     --  and leaving it up to the user
     vim.o.background = 'dark'
 
+    if opts.kontrast then
+      dunkel.name = 'dunkel-kontrast'
+      dunkel.options.palette = palette.kontrast
+    else
+      dunkel.name = 'dunkel'
+      dunkel.options.palette = palette.normal
+    end
+
     vim.g.colors_name = dunkel.name
 
     local theme = {
-      background        = dunkel.options.palette.background:rgb():hex(),
-      background_bright = dunkel.options.palette.background_light:rgb():hex(),
-      blue              = dunkel.options.palette.blue:rgb():hex(),
-      foreground        = dunkel.options.palette.foreground:rgb():hex(),
-      gray              = dunkel.options.palette.gray:rgb():hex(),
-      green             = dunkel.options.palette.green:rgb():hex(),
-      magenta           = dunkel.options.palette.magenta:rgb():hex(),
-      red               = dunkel.options.palette.red:rgb():hex(),
-      teal              = dunkel.options.palette.teal:rgb():hex(),
-      white             = dunkel.options.palette.white:rgb():hex(),
-      white_bright      = dunkel.options.palette.white_light:rgb():hex(),
-      yellow            = dunkel.options.palette.yellow:rgb():hex(),
+      background       = dunkel.options.palette.background:rgb():hex(),
+      background_light = dunkel.options.palette.background_light:rgb():hex(),
+      blue             = dunkel.options.palette.blue:rgb():hex(),
+      foreground       = dunkel.options.palette.foreground:rgb():hex(),
+      gray             = dunkel.options.palette.gray:rgb():hex(),
+      green            = dunkel.options.palette.green:rgb():hex(),
+      magenta          = dunkel.options.palette.magenta:rgb():hex(),
+      red              = dunkel.options.palette.red:rgb():hex(),
+      teal             = dunkel.options.palette.teal:rgb():hex(),
+      white            = dunkel.options.palette.white:rgb():hex(),
+      white_light      = dunkel.options.palette.white_light:rgb():hex(),
+      yellow           = dunkel.options.palette.yellow:rgb():hex(),
     }
-    theme.search_background = theme.background_bright
-    theme.search_foreground = theme.white_bright
+    theme.search_background = theme.background_light
+    theme.search_foreground = theme.white_light
 
     dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
 
     hi('Added', { fg = dunkel.theme.green })
     hi('Changed', { fg = dunkel.theme.blue })
     hi('Comment', { fg = dunkel.theme.gray })
-    hi('Conceal', { fg = dunkel.theme.white_bright, bg = dunkel.theme.background_bright })
+    hi('Conceal', { fg = dunkel.theme.white_light, bg = dunkel.theme.background_light })
     hi('Constant', { fg = dunkel.theme.white })
     hi('CurSearch', { bg = dunkel.theme.search_background })
     hi('Delimiter', { fg = dunkel.theme.red })
