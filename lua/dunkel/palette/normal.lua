@@ -37,19 +37,15 @@ magenta_dark     = color_shades(hsv.new(hsv.h(320), hsv.s(11.9), hsv.v(78.8)))
 local
 orange_light,
 orange,
-orange_dark      = color_shades(hsv.new(hsv.h(15), hsv.s(36.3), hsv.v(87.5)))
+orange_dark      = color_shades(hsv.new(hsv.h(22), hsv.s(35), hsv.v(87.5)))
 local
 red_dark,
 red,
 red_light        = color_shades(hsv.new(hsv.h(7), hsv.s(36.3), hsv.v(87.5)))
 local
-teal_dark,
-teal,
-teal_light       = color_shades(hsv.new(hsv.h(165), hsv.s(15.6), hsv.v(78)))
-local
 white_dark,
 white,
-white_light      = color_shades(hsv.new(hsv.h(45), hsv.s(10), hsv.v(78.8)))
+white_light      = color_shades(hsv.new(hsv.h(45), hsv.s(10), hsv.v(85.8)))
 local
 yellow_dark,
 yellow,
@@ -80,9 +76,6 @@ return {
   red = red,
   red_dark = red_dark,
   red_light = red_light,
-  teal = teal,
-  teal_dark = teal_dark,
-  teal_light = teal_light,
   white = white,
   white_dark = white_dark,
   white_light = white_light,
