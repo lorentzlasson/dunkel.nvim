@@ -1,4 +1,8 @@
 local hsv          = require('dunkel.hsv')
+local copy         = require('dunkel.util').copy
+
+local Palette      = {}
+Palette.__index    = Palette
 
 local light_offset = 12.5
 local dark_offset  = 2.8
@@ -55,7 +59,58 @@ yellow_dark,
 yellow,
 yellow_light     = color_shades(hsv.new(hsv.h(38), hsv.s(26.5), hsv.v(87.5)))
 
-return {
+local function new(palette)
+  return setmetatable(palette, Palette)
+end
+
+function Palette:adjust_h(value)
+  local adjusted = setmetatable({}, Palette)
+
+  -- TODO: what happens if one of the values max out?
+  -- The relationship between the colors won't be the same.
+  -- Maybe not a problem, we'll see
+  for k, v in pairs(self) do
+    adjusted[k] = v:adjust_h(value)
+  end
+
+  return adjusted
+end
+
+function Palette:adjust_s(value)
+  local adjusted = setmetatable({}, Palette)
+
+  -- TODO: what happens if one of the values max out?
+  -- The relationship between the colors won't be the same.
+  -- Maybe not a problem, we'll see
+  for k, v in pairs(self) do
+    adjusted[k] = v:adjust_s(value)
+  end
+
+  return adjusted
+end
+
+function Palette:adjust_v(value)
+  local adjusted = setmetatable({}, Palette)
+
+  -- TODO: what happens if one of the values max out?
+  -- The relationship between the colors won't be the same.
+  -- Maybe not a problem, we'll see
+  for k, v in pairs(self) do
+    adjusted[k] = v:adjust_v(value)
+  end
+
+  return adjusted
+end
+
+function Palette:adjust(adjust)
+  local adjusted = copy(self)
+
+  adjust(adjusted)
+
+  return adjusted
+end
+
+return new({
   background = background,
   background_dark = background_dark,
   background_light = background_light,
@@ -89,7 +144,7 @@ return {
   yellow = yellow,
   yellow_dark = yellow_dark,
   yellow_light = yellow_light,
-}
+})
 
 --return {
 --  background        = '#282828',

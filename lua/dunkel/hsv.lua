@@ -147,7 +147,7 @@ function Hsv:rgb()
 end
 
 function Hsv:adjust_h(value)
-  local new_h = self.h.adjust(value)
+  local new_h = self.h:adjust(value)
 
   local adjusted = copy(self)
   adjusted.h = new_h
@@ -155,7 +155,7 @@ function Hsv:adjust_h(value)
 end
 
 function Hsv:adjust_s(value)
-  local new_s = self.s.adjust(value)
+  local new_s = self.s:adjust(value)
 
   local adjusted = copy(self)
   adjusted.s = new_s
