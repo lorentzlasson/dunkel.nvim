@@ -1,5 +1,5 @@
 local palette = require('dunkel.palette')
-local reload = require('dunkel.util')
+local reload = require('dunkel.util').reload
 
 local hi = function(group, value)
   -- TODO: Read more about this
@@ -49,6 +49,7 @@ return {
 
     if vim.o.background == 'dark' then
       local theme = {
+        background_dark  = dunkel.options.palette.background_dark:rgb():hex(),
         background       = dunkel.options.palette.background:rgb():hex(),
         background_light = dunkel.options.palette.background_light:rgb():hex(),
         foreground       = dunkel.options.palette.foreground:rgb():hex(),
@@ -62,6 +63,7 @@ return {
       dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
     else
       local theme = {
+        background_dark  = dunkel.options.palette.background_light:rgb():hex(),
         background       = dunkel.options.palette.background:rgb():hex(),
         background_light = dunkel.options.palette.background_dark:rgb():hex(),
         foreground       = dunkel.options.palette.foreground:rgb():hex(),
@@ -80,7 +82,7 @@ return {
     hi('Comment', { fg = dunkel.theme.gray })
     hi('Conceal', { fg = dunkel.theme.white_light, bg = dunkel.theme.background_light })
     hi('Constant', { fg = dunkel.theme.white })
-    hi('CurSearch', { bg = dunkel.theme.background_light })
+    hi('CurSearch', { fg = dunkel.theme.white, bg = dunkel.theme.background_dark, bold = true })
     hi('CursorColumn', { bg = dunkel.theme.background_light })
     hi('CursorLine', { bg = dunkel.theme.background_light })
     hi('CursorLineNr', { fg = dunkel.theme.foreground })
@@ -120,7 +122,7 @@ return {
     hi('Question', { fg = dunkel.theme.foreground })
     hi('QuickFixLine', { fg = dunkel.theme.red })
     hi('Removed', { fg = dunkel.theme.red })
-    hi('Search', { fg = dunkel.theme.white_light, bg = dunkel.theme.background_light })
+    hi('Search', { fg = dunkel.theme.white, bg = dunkel.theme.background_light, bold = true })
     hi('SignColumn', { fg = dunkel.theme.gray })
     hi('Special', { fg = dunkel.theme.red })
     hi('Statement', { fg = dunkel.theme.red })
