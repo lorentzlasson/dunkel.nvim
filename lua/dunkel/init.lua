@@ -49,8 +49,8 @@ return {
 
     if vim.o.background == 'dark' then
       local theme = {
-        background_dark  = dunkel.options.palette.background_dark:rgb():hex(),
         background       = dunkel.options.palette.background:rgb():hex(),
+        background_dark  = dunkel.options.palette.background_dark:rgb():hex(),
         background_light = dunkel.options.palette.background_light:rgb():hex(),
         foreground       = dunkel.options.palette.foreground:rgb():hex(),
         gray             = dunkel.options.palette.gray:rgb():hex(),
@@ -63,8 +63,8 @@ return {
       dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
     else
       local theme = {
-        background_dark  = dunkel.options.palette.background_light:rgb():hex(),
         background       = dunkel.options.palette.background:rgb():hex(),
+        background_dark  = dunkel.options.palette.background_light:rgb():hex(),
         background_light = dunkel.options.palette.background_dark:rgb():hex(),
         foreground       = dunkel.options.palette.foreground:rgb():hex(),
         gray             = dunkel.options.palette.gray:rgb():hex(),
@@ -83,7 +83,7 @@ return {
     hi('Comment', { fg = dunkel.theme.gray })
     hi('Conceal', { fg = dunkel.theme.white_light, bg = dunkel.theme.background_light })
     hi('Constant', { fg = dunkel.theme.white })
-    hi('CurSearch', { fg = dunkel.theme.white, bg = dunkel.theme.background_dark, bold = true })
+    hi('CurSearch', { fg = dunkel.theme.white, bg = dunkel.theme.background, bold = true, underline = true })
     hi('CursorColumn', { bg = dunkel.theme.background_light })
     hi('CursorLine', { bg = dunkel.theme.background_light })
     hi('CursorLineNr', { fg = dunkel.theme.foreground })
