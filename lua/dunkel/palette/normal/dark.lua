@@ -28,7 +28,7 @@ gray_light       = color_shades(hsv.new(hsv.h(0), hsv.s(0), hsv.v(56.5)))
 local
 green_dark,
 green,
-green_light      = color_shades(hsv.new(hsv.h(105), hsv.s(19.1), hsv.v(76.1)))
+green_light      = color_shades(hsv.new(hsv.h(85), hsv.s(19.1), hsv.v(76.1)))
 
 local
 orange_light,

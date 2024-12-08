@@ -13,4 +13,16 @@ local function copy(t)
   return target
 end
 
-return { copy = copy }
+local function reload()
+  package.loaded['dunkel.palette'] = nil
+  package.loaded['dunkel.palette.normal'] = nil
+  package.loaded['dunkel.palette.normal.dark'] = nil
+  package.loaded['dunkel.palette.normal.light'] = nil
+  package.loaded['dunkel.palette.kontrast'] = nil
+  package.loaded['dunkel.palette.kontrast.dark'] = nil
+  package.loaded['dunkel.palette.kontrast.light'] = nil
+
+  palette = require('dunkel.palette')
+end
+
+return { copy = copy, reload = reload }
