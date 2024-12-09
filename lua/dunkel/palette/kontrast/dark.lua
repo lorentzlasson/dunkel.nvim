@@ -1,7 +1,7 @@
 local hsv              = require('dunkel.hsv')
 
-local background_dark  = hsv.new(hsv.h(0), hsv.s(0), hsv.v(6.4))
 local background       = hsv.new(hsv.h(0), hsv.s(0), hsv.v(9.4))
+local background_dark  = hsv.new(hsv.h(0), hsv.s(0), hsv.v(6.4))
 local background_light = hsv.new(hsv.h(0), hsv.s(0), hsv.v(12.4))
 local foreground       = hsv.new(hsv.h(36), hsv.s(32.3), hsv.v(95.5))
 local gray             = hsv.new(hsv.h(0), hsv.s(0), hsv.v(59.5))
@@ -12,13 +12,13 @@ local white            = hsv.new(hsv.h(45), hsv.s(10), hsv.v(87.8))
 local white_light      = hsv.new(hsv.h(0), hsv.s(0), hsv.v(93.3))
 
 return {
-  background_dark  = background_dark,
   background       = background,
+  background_dark  = background_dark,
   background_light = background_light,
   foreground       = foreground,
   gray             = gray,
-  orange           = orange,
   green            = green,
+  orange           = orange,
   red              = red,
   white            = white,
   white_light      = white_light,

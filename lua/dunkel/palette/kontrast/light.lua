@@ -1,70 +1,25 @@
-local hsv          = require('dunkel.hsv')
+local hsv              = require('dunkel.hsv')
 
-local light_offset = 3
-local dark_offset  = 3
-
-local function color_shades(color)
-  return
-      color:adjust_v(-dark_offset),
-      color,
-      color:adjust_v(light_offset)
-end
-
-local
-background_dark,
-background,
-background_light = color_shades(hsv.new(hsv.h(36), hsv.s(28.3), hsv.v(77.5)))
-
-local
-foreground_dark,
-foreground,
-foreground_light = color_shades(hsv.new(hsv.h(0), hsv.s(0), hsv.v(20.7)))
-
-local
-gray_dark,
-gray,
-gray_light       = color_shades(hsv.new(hsv.h(0), hsv.s(0), hsv.v(34.5)))
-
-local
-green_dark,
-green,
-green_light      = color_shades(hsv.new(hsv.h(105), hsv.s(76.3), hsv.v(25.5)))
-
-local
-orange_light,
-orange,
-orange_dark      = color_shades(hsv.new(hsv.h(22), hsv.s(76.3), hsv.v(35.5)))
-
-local
-red_dark,
-red,
-red_light        = color_shades(hsv.new(hsv.h(7), hsv.s(76.3), hsv.v(30.5)))
-
-local
-white_dark,
-white,
-white_light      = color_shades(hsv.new(hsv.h(0), hsv.s(0), hsv.v(10)))
+local background       = hsv.new(hsv.h(36), hsv.s(28.3), hsv.v(77.5))
+local background_dark  = hsv.new(hsv.h(36), hsv.s(28.3), hsv.v(74.5))
+local background_light = hsv.new(hsv.h(36), hsv.s(28.3), hsv.v(80.5))
+local foreground       = hsv.new(hsv.h(0), hsv.s(0), hsv.v(20.7))
+local gray             = hsv.new(hsv.h(0), hsv.s(0), hsv.v(34.5))
+local green            = hsv.new(hsv.h(105), hsv.s(76.3), hsv.v(25.5))
+local orange           = hsv.new(hsv.h(22), hsv.s(76.3), hsv.v(35.5))
+local red              = hsv.new(hsv.h(7), hsv.s(76.3), hsv.v(30.5))
+local white            = hsv.new(hsv.h(0), hsv.s(0), hsv.v(10))
+local white_light      = hsv.new(hsv.h(0), hsv.s(0), hsv.v(13))
 
 return {
-  background = background,
-  background_dark = background_dark,
+  background       = background,
+  background_dark  = background_dark,
   background_light = background_light,
-  foreground = foreground,
-  foreground_dark = foreground_dark,
-  foreground_light = foreground_light,
-  gray = gray,
-  gray_dark = gray_dark,
-  gray_light = gray_light,
-  green = green,
-  green_dark = green_dark,
-  green_light = green_light,
-  orange = orange,
-  orange_dark = orange_dark,
-  orange_light = orange_light,
-  red = red,
-  red_dark = red_dark,
-  red_light = red_light,
-  white = white,
-  white_dark = white_dark,
-  white_light = white_light,
+  foreground       = foreground,
+  gray             = gray,
+  green            = green,
+  orange           = orange,
+  red              = red,
+  white            = white,
+  white_light      = white_light,
 }
