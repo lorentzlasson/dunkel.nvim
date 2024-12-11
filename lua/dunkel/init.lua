@@ -126,7 +126,7 @@ return {
     hi('MoreMsg', { fg = dunkel.theme.white })
     hi('NonText', { fg = dunkel.theme.gray })
     hi('Normal', { fg = dunkel.theme.foreground, bg = dunkel.theme.background })
-    hi('NormalFloat', { fg = dunkel.theme.foreground })
+    hi('NormalFloat', { bg = dunkel.theme.background_light })
     hi('Operator', { fg = dunkel.theme.white })
     hi('Pmenu', { bg = dunkel.theme.background_light })
     hi('PmenuSel', { bg = dunkel.theme.background, bold = true })
