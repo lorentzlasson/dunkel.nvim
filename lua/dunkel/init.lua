@@ -81,7 +81,7 @@ return {
     hi('Changed', { fg = dunkel.theme.orange })
     hi('ColorColumn', { fg = dunkel.theme.gray, bg = dunkel.theme.background_dark })
     hi('Comment', { fg = dunkel.theme.gray })
-    hi('Conceal', { fg = dunkel.theme.white_light, bg = dunkel.theme.background_light })
+    hi('Conceal', { fg = dunkel.theme.white, bg = dunkel.theme.background_dark })
     hi('Constant', { fg = dunkel.theme.white })
     hi('CurSearch', { fg = dunkel.theme.white, bg = dunkel.theme.background, bold = true, underline = true })
     hi('CursorColumn', { bg = dunkel.theme.background_light })
