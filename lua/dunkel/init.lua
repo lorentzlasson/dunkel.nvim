@@ -79,7 +79,7 @@ return {
 
     hi('Added', { fg = dunkel.theme.green })
     hi('Changed', { fg = dunkel.theme.orange })
-    hi('ColorColumn', { fg = dunkel.theme.gray, bg = dunkel.theme.background_dark })
+    hi('ColorColumn', { bg = dunkel.theme.background_dark })
     hi('Comment', { fg = dunkel.theme.gray })
     hi('Conceal', { fg = dunkel.theme.white, bg = dunkel.theme.background_dark })
     hi('Constant', { fg = dunkel.theme.white })
