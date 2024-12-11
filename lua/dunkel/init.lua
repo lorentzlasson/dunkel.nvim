@@ -122,6 +122,7 @@ return {
     hi('Function', { fg = dunkel.theme.green })
     hi('Identifier', { fg = dunkel.theme.foreground })
     hi('LineNr', { fg = dunkel.theme.gray })
+    hi('MatchParen', { bg = dunkel.theme.gray, bold = true })
     hi('ModeMsg', { fg = dunkel.theme.white })
     hi('MoreMsg', { fg = dunkel.theme.white })
     hi('NonText', { fg = dunkel.theme.gray })
