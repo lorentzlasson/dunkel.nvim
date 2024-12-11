@@ -84,6 +84,7 @@ return {
     hi('Conceal', { fg = dunkel.theme.white, bg = dunkel.theme.background_dark })
     hi('Constant', { fg = dunkel.theme.white })
     hi('CurSearch', { fg = dunkel.theme.white, bg = dunkel.theme.background_light, bold = true, underline = true })
+    hi('Cursor', { reverse = true })
     hi('CursorColumn', { bg = dunkel.theme.background_light })
     hi('CursorLine', { bg = dunkel.theme.background_light })
     hi('CursorLineNr', { fg = dunkel.theme.foreground })
@@ -147,6 +148,8 @@ return {
     hi('Todo', { fg = dunkel.theme.foreground })
     hi('Type', { fg = dunkel.theme.green })
     hi('WarningMsg', { fg = dunkel.theme.foreground })
+
+    hi('lCursor', { reverse = true })
 
     hi('@_label', { fg = dunkel.theme.orange })
     hi('@_url', { fg = dunkel.theme.orange })
