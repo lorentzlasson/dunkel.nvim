@@ -143,7 +143,7 @@ return {
     hi('SpellLocal', { sp = dunkel.theme.foreground, undercurl = true })
     hi('SpellRare', { sp = dunkel.theme.white, undercurl = true })
     hi('Statement', { fg = dunkel.theme.red })
-    hi('StatusLine', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
+    hi('StatusLine', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light, bold = true })
     hi('StatusLineNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
     hi('StatusLineTermNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
     hi('String', { fg = dunkel.theme.white })
@@ -152,6 +152,8 @@ return {
     hi('Todo', { fg = dunkel.theme.foreground })
     hi('Type', { fg = dunkel.theme.green })
     hi('WarningMsg', { fg = dunkel.theme.foreground })
+    hi('WinBar', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light, bold = true })
+    hi('WinBarNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
 
     hi('lCursor', { reverse = true })
 
