@@ -128,6 +128,7 @@ return {
     hi('Normal', { fg = dunkel.theme.foreground, bg = dunkel.theme.background })
     hi('NormalFloat', { fg = dunkel.theme.foreground })
     hi('Operator', { fg = dunkel.theme.white })
+    hi('Pmenu', { bg = dunkel.theme.background_light })
     hi('PreProc', { fg = dunkel.theme.red })
     hi('Question', { fg = dunkel.theme.foreground })
     hi('QuickFixLine', { fg = dunkel.theme.red })
