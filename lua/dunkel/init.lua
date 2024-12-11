@@ -130,6 +130,7 @@ return {
     hi('Operator', { fg = dunkel.theme.white })
     hi('Pmenu', { bg = dunkel.theme.background_light })
     hi('PmenuSel', { bg = dunkel.theme.background, bold = true })
+    hi('PmenuThumb', { bg = dunkel.theme.gray })
     hi('PreProc', { fg = dunkel.theme.red })
     hi('Question', { fg = dunkel.theme.foreground })
     hi('QuickFixLine', { fg = dunkel.theme.red })
