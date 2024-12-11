@@ -151,6 +151,7 @@ return {
     hi('Title', { fg = dunkel.theme.foreground })
     hi('Todo', { fg = dunkel.theme.foreground })
     hi('Type', { fg = dunkel.theme.green })
+    hi('Visual', { bg = dunkel.theme.gray, fg = dunkel.theme.background })
     hi('WarningMsg', { fg = dunkel.theme.foreground })
     hi('WinBar', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light, bold = true })
     hi('WinBarNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
