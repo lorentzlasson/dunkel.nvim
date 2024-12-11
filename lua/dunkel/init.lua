@@ -147,6 +147,7 @@ return {
     hi('StatusLineNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
     hi('StatusLineTermNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
     hi('String', { fg = dunkel.theme.white })
+    hi('TabLineSel', { fg = dunkel.theme.foreground, bg = dunkel.theme.background, bold = true })
     hi('Title', { fg = dunkel.theme.foreground })
     hi('Todo', { fg = dunkel.theme.foreground })
     hi('Type', { fg = dunkel.theme.green })
