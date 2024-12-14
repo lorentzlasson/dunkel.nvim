@@ -52,13 +52,13 @@ return {
         background       = dunkel.options.palette.background:rgb():hex(),
         background_dark  = dunkel.options.palette.background_dark:rgb():hex(),
         background_light = dunkel.options.palette.background_light:rgb():hex(),
+        contrast         = dunkel.options.palette.contrast:rgb():hex(),
+        contrast_light   = dunkel.options.palette.contrast_light:rgb():hex(),
         foreground       = dunkel.options.palette.foreground:rgb():hex(),
         gray             = dunkel.options.palette.gray:rgb():hex(),
         green            = dunkel.options.palette.green:rgb():hex(),
         orange           = dunkel.options.palette.orange:rgb():hex(),
         red              = dunkel.options.palette.red:rgb():hex(),
-        white            = dunkel.options.palette.white:rgb():hex(),
-        white_light      = dunkel.options.palette.white_light:rgb():hex(),
       }
       dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
     else
@@ -66,13 +66,13 @@ return {
         background       = dunkel.options.palette.background:rgb():hex(),
         background_dark  = dunkel.options.palette.background_light:rgb():hex(),
         background_light = dunkel.options.palette.background_dark:rgb():hex(),
+        contrast         = dunkel.options.palette.contrast:rgb():hex(),
+        contrast_light   = dunkel.options.palette.contrast_light:rgb():hex(),
         foreground       = dunkel.options.palette.foreground:rgb():hex(),
         gray             = dunkel.options.palette.gray:rgb():hex(),
         green            = dunkel.options.palette.green:rgb():hex(),
         orange           = dunkel.options.palette.orange:rgb():hex(),
         red              = dunkel.options.palette.red:rgb():hex(),
-        white            = dunkel.options.palette.white:rgb():hex(),
-        white_light      = dunkel.options.palette.white_light:rgb():hex(),
       }
       dunkel.theme = vim.tbl_deep_extend('force', theme, dunkel.options.theme)
     end
@@ -81,9 +81,9 @@ return {
     hi('Changed', { fg = dunkel.theme.orange })
     hi('ColorColumn', { bg = dunkel.theme.background_dark })
     hi('Comment', { fg = dunkel.theme.gray })
-    hi('Conceal', { fg = dunkel.theme.white, bg = dunkel.theme.background_dark })
-    hi('Constant', { fg = dunkel.theme.white })
-    hi('CurSearch', { fg = dunkel.theme.white, bg = dunkel.theme.background_light, bold = true, underline = true })
+    hi('Conceal', { fg = dunkel.theme.contrast, bg = dunkel.theme.background_dark })
+    hi('Constant', { fg = dunkel.theme.contrast })
+    hi('CurSearch', { fg = dunkel.theme.contrast, bg = dunkel.theme.background_light, bold = true, underline = true })
     hi('Cursor', { reverse = true })
     hi('CursorColumn', { bg = dunkel.theme.background_light })
     hi('CursorLine', { bg = dunkel.theme.background_light })
@@ -92,19 +92,19 @@ return {
 
     hi('DiagnosticError', { fg = dunkel.theme.red })
     hi('DiagnosticHint', { fg = dunkel.theme.gray })
-    hi('DiagnosticInfo', { fg = dunkel.theme.white })
+    hi('DiagnosticInfo', { fg = dunkel.theme.contrast })
     hi('DiagnosticOk', { fg = dunkel.theme.green })
     hi('DiagnosticWarn', { fg = dunkel.theme.orange, })
 
     hi('DiagnosticSignError', { fg = dunkel.theme.red })
     hi('DiagnosticSignHint', { fg = dunkel.theme.gray })
-    hi('DiagnosticSignInfo', { fg = dunkel.theme.white })
+    hi('DiagnosticSignInfo', { fg = dunkel.theme.contrast })
     hi('DiagnosticSignOk', { fg = dunkel.theme.green })
     hi('DiagnosticSignWarn', { fg = dunkel.theme.orange })
 
     hi('DiagnosticUnderlineError', { sp = dunkel.theme.red, underline = true })
     hi('DiagnosticUnderlineHint', { sp = dunkel.theme.gray, underline = true })
-    hi('DiagnosticUnderlineInfo', { sp = dunkel.theme.white, underline = true })
+    hi('DiagnosticUnderlineInfo', { sp = dunkel.theme.contrast, underline = true })
     hi('DiagnosticUnderlineOk', { sp = dunkel.theme.green, underline = true })
     hi('DiagnosticUnderlineWarn', { sp = dunkel.theme.orange, underline = true })
 
@@ -122,13 +122,13 @@ return {
     hi('Function', { fg = dunkel.theme.green })
     hi('Identifier', { fg = dunkel.theme.foreground })
     hi('LineNr', { fg = dunkel.theme.gray })
-    hi('MatchParen', { fg = dunkel.theme.white, bold = true })
-    hi('ModeMsg', { fg = dunkel.theme.white })
-    hi('MoreMsg', { fg = dunkel.theme.white })
+    hi('MatchParen', { fg = dunkel.theme.contrast, bold = true })
+    hi('ModeMsg', { fg = dunkel.theme.contrast })
+    hi('MoreMsg', { fg = dunkel.theme.contrast })
     hi('NonText', { fg = dunkel.theme.gray })
     hi('Normal', { fg = dunkel.theme.foreground, bg = dunkel.theme.background })
     hi('NormalFloat', { bg = dunkel.theme.background_light })
-    hi('Operator', { fg = dunkel.theme.white })
+    hi('Operator', { fg = dunkel.theme.contrast })
     hi('Pmenu', { bg = dunkel.theme.background_light })
     hi('PmenuSel', { bg = dunkel.theme.background, bold = true })
     hi('PmenuThumb', { bg = dunkel.theme.gray })
@@ -142,12 +142,12 @@ return {
     hi('SpellBad', { sp = dunkel.theme.red, undercurl = true })
     hi('SpellCap', { sp = dunkel.theme.orange, undercurl = true })
     hi('SpellLocal', { sp = dunkel.theme.foreground, undercurl = true })
-    hi('SpellRare', { sp = dunkel.theme.white, undercurl = true })
+    hi('SpellRare', { sp = dunkel.theme.contrast, undercurl = true })
     hi('Statement', { fg = dunkel.theme.red })
     hi('StatusLine', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light, bold = true })
     hi('StatusLineNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
     hi('StatusLineTermNC', { fg = dunkel.theme.foreground, bg = dunkel.theme.background_light })
-    hi('String', { fg = dunkel.theme.white })
+    hi('String', { fg = dunkel.theme.contrast })
     hi('TabLineSel', { fg = dunkel.theme.foreground, bg = dunkel.theme.background, bold = true })
     hi('Title', { fg = dunkel.theme.foreground })
     hi('Todo', { fg = dunkel.theme.foreground })
