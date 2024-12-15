@@ -1,5 +1,4 @@
 local palette = require('dunkel.palette')
-local reload = require('dunkel.util').reload
 
 local hi = function(group, value)
   -- TODO: Read more about this
@@ -23,8 +22,6 @@ dunkel.options = vim.deepcopy(dunkel.default_options)
 
 return {
   load = function(opts)
-    --reload()
-
     opts = opts or { kontrast = false }
 
     vim.cmd.highlight('clear')
