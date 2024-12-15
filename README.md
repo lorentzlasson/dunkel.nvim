@@ -9,6 +9,24 @@ occasionally interrupted by a car passing by - and you, in transit between islan
 
 ## Colorscheme
 
+Switch between the four variants with `colorscheme` and `background`.
+
+```vim
+:set background=dark
+```
+
+```vim
+:set background=light
+```
+
+```vim
+:colorscheme dunkel
+```
+
+```vim
+:colorscheme dunkel-kontrast
+```
+
 ### Dark
 
 Dark version of the colorscheme.
