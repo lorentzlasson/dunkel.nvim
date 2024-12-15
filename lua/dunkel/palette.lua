@@ -57,21 +57,22 @@ function Palette:adjust(adjust)
   return adjusted
 end
 
-return {
-  normal = new(normal),
-  kontrast = new(kontrast),
-}
+local function resolve(settings)
+  if settings.kontrast then
+    if settings.dark_mode then
+      return kontrast.dark
+    else
+      return kontrast.light
+    end
+  else
+    if settings.dark_mode then
+      return normal.dark
+    else
+      return normal.light
+    end
+  end
+end
 
---return {
---  background        = '#282828',
---  blue              = '#b7c0c8',
---  foreground        = '#dfc6a0',
---  gray              = '#909090',
---  green             = '#acc29d',
---  magenta           = '#c9b1c1',
---  red               = '#df978e',
---  teal              = '#a8c7bf',
---  white             = '#c9c4b5',
---  white_bright      = '#eeeeee',
---  yellow            = '#dfc9a4',
---}
+return {
+  resolve = resolve,
+}
