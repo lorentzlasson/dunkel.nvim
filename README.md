@@ -1,10 +1,86 @@
-# nvim-dunkel
+# dunkel.nvim
 
+ ![Dunkel banner](./resource/image/banner.png "Dunkel")
 
-## dependencies
+*A long walk during the dark hours, with soft reflections on the asphalt from tirelessly working traffic lights, 
+occasionally interrupted by a car passing by - and you, in transit between islands of humming streetlights.*
 
+**A neovim colorscheme**
+
+## Colorscheme
+
+### Dark
+
+Dark version of the colorscheme.
+
+**Palette**
+
+![Palette of dark colorscheme](./resource/image/palette-normal-dark.png "Palette dark")
+
+**Example**
+
+![Example of dark colorscheme](./resource/image/example-normal-dark.png "Example dark")
+
+**Configuration**
+
+```lua
+vim.cmd [[ colorscheme dunkel ]]
+vim.cmd [[ background=dark ]]
 ```
-luarocks install fun
-luarocks install package_name --lua-version 5.1 --tree lua/dunkel/deps
-luarocks install fun --tree lua/dunkel/deps
+
+### High contrast dark
+
+High contrast dark version of the colorscheme.
+
+**Palette**
+
+![Palette of high contrast dark colorscheme](./resource/image/palette-kontrast-dark.png "Palette high contrast dark")
+
+**Example**
+
+![Example of high contrast dark colorscheme](./resource/image/example-kontrast-dark.png "Example high contrast dark")
+
+**Configuration**
+
+```lua
+vim.cmd [[ colorscheme dunkel-kontrast ]]
+vim.cmd [[ background=dark ]]
+```
+
+### Light
+
+Light version of the colorscheme.
+
+**Palette**
+
+![Palette of light colorscheme](./resource/image/palette-normal-light.png "Palette light")
+
+**Example**
+
+![Example of light colorscheme](./resource/image/example-normal-light.png "Example light")
+
+**Configuration**
+
+```lua
+vim.cmd [[ colorscheme dunkel ]]
+vim.cmd [[ background=light ]]
+```
+
+### High contrast light
+
+High contrast light version of the colorscheme.
+
+**Palette**
+
+![Palette of high contrast light colorscheme](./resource/image/palette-kontrast-light.png "Palette high kontrast light")
+
+**Example**
+
+![Example of high contrast light colorscheme](./resource/image/example-kontrast-light.png "Example high contrast light")
+
+**Configuration**
+
+```lua
+vim.cmd [[ colorscheme dunkel-kontrast ]]
+vim.cmd [[ background=light ]]
 ```
