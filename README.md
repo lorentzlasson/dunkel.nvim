@@ -7,6 +7,22 @@ occasionally interrupted by a car passing by - and you, in transit between islan
 
 **A neovim colorscheme**
 
+## Installation
+
+After installing `dunkel.nvim`, choose between one of the [four configurations](#Colorscheme).
+
+### lazy.nvim
+
+```lua
+-- `plugin/dunkel.nvim.lua`
+
+return {
+  'dunkel.nvim',
+  url = 'https://codeberg.org/fabrlyn/dunkel.nvim.git',
+}
+```
+
+
 ## Colorscheme
 
 Switch between the four variants with `colorscheme` and `background`.
