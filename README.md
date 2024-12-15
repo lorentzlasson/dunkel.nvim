@@ -9,7 +9,7 @@ occasionally interrupted by a car passing by - and you, in transit between islan
 
 ## Installation
 
-After installing `dunkel.nvim`, choose between one of the [four configurations](#Colorscheme).
+After installing `dunkel.nvim`, choose between one of the [four configurations](#colorscheme).
 
 ### lazy.nvim
 
