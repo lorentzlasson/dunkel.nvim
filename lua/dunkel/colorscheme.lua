@@ -108,6 +108,37 @@ local function configure(settings)
 
   hi('NvimTreeFolderIcon', { fg = settings.theme.orange })
   hi('NvimTreeGitDirtyIcon', { fg = settings.theme.orange })
+
+  hi('DunkelFzfBg', { bg = settings.theme.background })
+  hi('DunkelFzfBgPlus', { bg = settings.theme.background })
+  hi('DunkelFzfBorder', { fg = settings.theme.foreground })
+  hi('DunkelFzfFg', { fg = settings.theme.foreground })
+  hi('DunkelFzfFgPlus', { fg = settings.theme.red })
+  hi('DunkelFzfHeader', { fg = settings.theme.foreground })
+  hi('DunkelFzfHl', { fg = settings.theme.red })
+  hi('DunkelFzfHlPlus', { fg = settings.theme.red })
+  hi('DunkelFzfInfo', { fg = settings.theme.foreground })
+  hi('DunkelFzfMarker', { fg = settings.theme.red })
+  hi('DunkelFzfPointer', { fg = settings.theme.red })
+  hi('DunkelFzfPrompt', { fg = settings.theme.foreground })
+  hi('DunkelFzfSpinner', { fg = settings.theme.red })
+
+  vim.g.fzf_colors =
+  {
+    ['bg']      = { 'bg', 'DunkelFzfBg' },
+    ['bg+']     = { 'bg', 'DunkelFzfBgPlus' },
+    ['border']  = { 'fg', 'DunkelFzfBorder' },
+    ['fg']      = { 'fg', 'DunkelFzfFg' },
+    ['fg+']     = { 'fg', 'DunkelFzfFgPlus' },
+    ['header']  = { 'fg', 'DunkelFzfHeader' },
+    ['hl']      = { 'fg', 'DunkelFzfHl' },
+    ['hl+']     = { 'fg', 'DunkelFzfHlPlus' },
+    ['info']    = { 'fg', 'DunkelFzfInfo' },
+    ['marker']  = { 'fg', 'DunkelFzfMarker' },
+    ['pointer'] = { 'fg', 'DunkelFzfPointer' },
+    ['prompt']  = { 'fg', 'DunkelFzfPrompt' },
+    ['spinner'] = { 'fg', 'DunkelFzfSpinner' },
+  }
 end
 
 return { configure = configure }
