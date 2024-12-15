@@ -2,7 +2,7 @@ local colorscheme = require('dunkel.colorscheme')
 local palette = require('dunkel.palette')
 local theme = require('dunkel.theme')
 
-local default_opts = { kontrast = false }
+local DEFAULT_OPTS = { kontrast = false }
 
 local dunkel = {
   settings = {
@@ -11,7 +11,9 @@ local dunkel = {
     palette = nil,
     theme = nil,
   },
-  opts = {}
+  opts = {},
+  load_opts = {},
+  setup_opts = {},
 }
 
 local function get_color_name(settings)
@@ -22,8 +24,8 @@ local function get_color_name(settings)
   end
 end
 
-local function load(opts)
-  dunkel.opts = vim.tbl_deep_extend('force', dunkel.opts, opts or {})
+local function apply()
+  dunkel.opts = vim.tbl_deep_extend('force', dunkel.setup_opts, dunkel.load_opts)
 
   dunkel.settings.kontrast = dunkel.opts.kontrast
   dunkel.settings.dark_mode = vim.o.background == 'dark'
@@ -45,13 +47,26 @@ local function load(opts)
   end
 end
 
+local function load(opts)
+  dunkel.load_opts = vim.tbl_deep_extend('force', DEFAULT_OPTS, opts or {})
+  apply()
+end
+
 local function setup(opts)
-  dunkel.opts = vim.tbl_deep_extend(
+  dunkel.setup_opts = vim.tbl_deep_extend(
     'force',
-    default_opts,
+    DEFAULT_OPTS,
     opts
   )
 end
+
+local au_group = vim.api.nvim_create_augroup('dunkel', { clear = true })
+
+vim.api.nvim_create_autocmd({ "OptionSet" }, {
+  group = au_group,
+  pattern = { "background" },
+  callback = apply,
+})
 
 return {
   load = load,
