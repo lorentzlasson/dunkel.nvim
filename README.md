@@ -1,6 +1,6 @@
 # dunkel.nvim
 
- ![Dunkel banner](./resource/image/banner.png "Dunkel")
+ ![Dunkel banner](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/banner.png "Dunkel")
 
 *A long walk during the dark hours, with soft reflections on the asphalt from tirelessly working traffic lights, 
 occasionally interrupted by a car passing by - and you, in transit between islands of humming streetlights.*
@@ -49,11 +49,11 @@ Dark version of the colorscheme.
 
 **Palette**
 
-![Palette of dark colorscheme](./resource/image/palette-normal-dark.png "Palette dark")
+![Palette of dark colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/palette-normal-dark.png "Palette dark")
 
 **Example**
 
-![Example of dark colorscheme](./resource/image/example-normal-dark.png "Example dark")
+![Example of dark colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/example-normal-dark.png "Example dark")
 
 **Configuration**
 
@@ -68,11 +68,11 @@ High contrast dark version of the colorscheme.
 
 **Palette**
 
-![Palette of high contrast dark colorscheme](./resource/image/palette-kontrast-dark.png "Palette high contrast dark")
+![Palette of high contrast dark colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/palette-kontrast-dark.png "Palette high contrast dark")
 
 **Example**
 
-![Example of high contrast dark colorscheme](./resource/image/example-kontrast-dark.png "Example high contrast dark")
+![Example of high contrast dark colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/example-kontrast-dark.png "Example high contrast dark")
 
 **Configuration**
 
@@ -87,11 +87,11 @@ Light version of the colorscheme.
 
 **Palette**
 
-![Palette of light colorscheme](./resource/image/palette-normal-light.png "Palette light")
+![Palette of light colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/palette-normal-light.png "Palette light")
 
 **Example**
 
-![Example of light colorscheme](./resource/image/example-normal-light.png "Example light")
+![Example of light colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/example-normal-light.png "Example light")
 
 **Configuration**
 
@@ -106,11 +106,11 @@ High contrast light version of the colorscheme.
 
 **Palette**
 
-![Palette of high contrast light colorscheme](./resource/image/palette-kontrast-light.png "Palette high kontrast light")
+![Palette of high contrast light colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/palette-kontrast-light.png "Palette high kontrast light")
 
 **Example**
 
-![Example of high contrast light colorscheme](./resource/image/example-kontrast-light.png "Example high contrast light")
+![Example of high contrast light colorscheme](https://pub-323cc1b77c9d475483e613c7ebb11683.r2.dev/example-kontrast-light.png "Example high contrast light")
 
 **Configuration**
 
