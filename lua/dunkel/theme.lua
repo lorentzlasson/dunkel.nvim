@@ -1,6 +1,3 @@
-local Theme = {}
-Theme.__index = Theme
-
 local new = function(theme_hsv)
   local theme_rgb = {}
   for name, value in pairs(theme_hsv) do
@@ -12,13 +9,11 @@ local new = function(theme_hsv)
     theme_hex[name] = value:hex()
   end
 
-  local theme = {
+  return {
     hsv = theme_hsv,
     rgb = theme_rgb,
     hex = theme_hex
   }
-
-  return setmetatable(theme, Theme)
 end
 
 local dark = function(palette)
