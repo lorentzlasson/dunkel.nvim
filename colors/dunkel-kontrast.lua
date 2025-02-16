@@ -1,1 +1,1 @@
-require('dunkel').load({ kontrast = true })
+require('dunkel').run({ kontrast = true })

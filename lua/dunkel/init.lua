@@ -39,7 +39,7 @@ local function apply()
   colorscheme.configure(dunkel.settings)
 end
 
-local function load(opts)
+local function run(opts)
   dunkel.load_opts = vim.tbl_deep_extend('force', DEFAULT_OPTS, opts or {})
   apply()
 end
@@ -61,6 +61,6 @@ vim.api.nvim_create_autocmd({ "OptionSet" }, {
 })
 
 return {
-  load = load,
+  run = run,
   setup = setup,
 }
