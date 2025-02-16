@@ -76,9 +76,9 @@ end
 function Rgb:hex()
   return
       '#' ..
-      ('%02X'):format(self.r.value) ..
-      ('%02X'):format(self.g.value) ..
-      ('%02X'):format(self.b.value)
+      ('%02x'):format(self.r.value) ..
+      ('%02x'):format(self.g.value) ..
+      ('%02x'):format(self.b.value)
 end
 
 return {
