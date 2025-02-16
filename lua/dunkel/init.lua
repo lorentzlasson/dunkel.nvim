@@ -9,6 +9,11 @@ local dunkel = {
     palette = nil,
     theme = nil,
   },
+  plugins = {
+    fzf_lua = 'dunkel.plugin.fzf_lua',
+    nvim_tree = 'dunkel.plugin.nvim_tree',
+    vim_gitgutter = 'dunkel.plugin.vim_gitgutter',
+  },
   opts = {},
 }
 

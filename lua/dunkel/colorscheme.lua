@@ -99,43 +99,11 @@ local function configure(dunkel)
   hi('@type.css', { fg = theme.red })
   hi('@variable', { fg = theme.foreground })
 
-  hi('GitGutterAdd', { fg = theme.green })
-  hi('GitGutterChange', { fg = theme.orange })
-  hi('GitGutterDelete', { fg = theme.red })
-
-  hi('NvimTreeFolderIcon', { fg = theme.orange })
-  hi('NvimTreeGitDirtyIcon', { fg = theme.orange })
-
-  hi('DunkelFzfBg', { bg = theme.background })
-  hi('DunkelFzfBgPlus', { bg = theme.background })
-  hi('DunkelFzfBorder', { fg = theme.foreground })
-  hi('DunkelFzfFg', { fg = theme.foreground })
-  hi('DunkelFzfFgPlus', { fg = theme.red })
-  hi('DunkelFzfHeader', { fg = theme.foreground })
-  hi('DunkelFzfHl', { fg = theme.red })
-  hi('DunkelFzfHlPlus', { fg = theme.red })
-  hi('DunkelFzfInfo', { fg = theme.foreground })
-  hi('DunkelFzfMarker', { fg = theme.red })
-  hi('DunkelFzfPointer', { fg = theme.red })
-  hi('DunkelFzfPrompt', { fg = theme.foreground })
-  hi('DunkelFzfSpinner', { fg = theme.red })
-
-  vim.g.fzf_colors =
-  {
-    ['bg']      = { 'bg', 'DunkelFzfBg' },
-    ['bg+']     = { 'bg', 'DunkelFzfBgPlus' },
-    ['border']  = { 'fg', 'DunkelFzfBorder' },
-    ['fg']      = { 'fg', 'DunkelFzfFg' },
-    ['fg+']     = { 'fg', 'DunkelFzfFgPlus' },
-    ['header']  = { 'fg', 'DunkelFzfHeader' },
-    ['hl']      = { 'fg', 'DunkelFzfHl' },
-    ['hl+']     = { 'fg', 'DunkelFzfHlPlus' },
-    ['info']    = { 'fg', 'DunkelFzfInfo' },
-    ['marker']  = { 'fg', 'DunkelFzfMarker' },
-    ['pointer'] = { 'fg', 'DunkelFzfPointer' },
-    ['prompt']  = { 'fg', 'DunkelFzfPrompt' },
-    ['spinner'] = { 'fg', 'DunkelFzfSpinner' },
-  }
+  for plugin, enabled in pairs(dunkel.opts.plugins) do
+    if enabled and dunkel.plugins[plugin] then
+      require(dunkel.plugins[plugin]).configure(dunkel)
+    end
+  end
 end
 
 return { configure = configure }
