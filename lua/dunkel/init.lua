@@ -34,17 +34,9 @@ local function apply()
 
   dunkel.settings.palette = palette.resolve(dunkel.settings)
 
-  if dunkel.opts.before ~= nil then
-    dunkel.opts.before(dunkel.settings)
-  end
-
   dunkel.settings.theme = theme.new(dunkel.settings)
 
   colorscheme.configure(dunkel.settings)
-
-  if dunkel.opts.on_post ~= nil then
-    dunkel.opts.on_post(dunkel.settings)
-  end
 end
 
 local function load(opts)
