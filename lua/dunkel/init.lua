@@ -12,19 +12,15 @@ local dunkel = {
   opts = {},
 }
 
-local function get_color_name(settings)
-  if settings.kontrast then
-    return 'dunkel-kontrast'
-  else
-    return 'dunkel'
-  end
-end
-
 local function apply(opts)
+  if opts.kontrast then
+    vim.g.colors_name = 'dunkel-kontrast'
+  else
+    vim.g.colors_name = 'dunkel'
+  end
+
   dunkel.settings.kontrast = opts.kontrast
   dunkel.settings.dark_mode = vim.o.background == 'dark'
-
-  vim.g.colors_name = get_color_name(dunkel.settings)
 
   dunkel.settings.palette = palette.resolve(dunkel.settings)
 
