@@ -1,6 +1,6 @@
 local hi = require('dunkel.colorscheme.util').hi
 
-local function configure(dunkel)
+local configure = function(dunkel)
   local theme = dunkel.settings.theme.hex
 
   vim.cmd.highlight('clear')
