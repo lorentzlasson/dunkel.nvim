@@ -19,9 +19,18 @@ After installing `dunkel.nvim`, choose between one of the [four configurations](
 return {
   'dunkel.nvim',
   url = 'https://codeberg.org/fabrlyn/dunkel.nvim.git',
+  opts = {
+    -- Enable colorscheme configuration for plugins:
+    --   `true` = enabled
+    --   `false` or missing key = disabled
+    plugins = {
+      fzf_lua = true, -- make sure to enable colors in the plugin as well, `opts.fzf_colors = { true }`.
+      nvim_tree = true,
+      vim_gitgutter = true,
+    }
+  }
 }
 ```
-
 
 ## Colorscheme
 
