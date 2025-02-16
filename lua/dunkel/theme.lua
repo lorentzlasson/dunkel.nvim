@@ -1,31 +1,58 @@
-local function new(settings)
-  if settings.dark_mode then
-    return {
-      background       = settings.palette.background:rgb():hex(),
-      background_dark  = settings.palette.background_dark:rgb():hex(),
-      background_light = settings.palette.background_light:rgb():hex(),
-      contrast         = settings.palette.contrast:rgb():hex(),
-      contrast_light   = settings.palette.contrast_light:rgb():hex(),
-      foreground       = settings.palette.foreground:rgb():hex(),
-      gray             = settings.palette.gray:rgb():hex(),
-      green            = settings.palette.green:rgb():hex(),
-      orange           = settings.palette.orange:rgb():hex(),
-      red              = settings.palette.red:rgb():hex(),
-    }
-  else
-    return {
-      background       = settings.palette.background:rgb():hex(),
-      background_dark  = settings.palette.background_light:rgb():hex(),
-      background_light = settings.palette.background_dark:rgb():hex(),
-      contrast         = settings.palette.contrast:rgb():hex(),
-      contrast_light   = settings.palette.contrast_light:rgb():hex(),
-      foreground       = settings.palette.foreground:rgb():hex(),
-      gray             = settings.palette.gray:rgb():hex(),
-      green            = settings.palette.green:rgb():hex(),
-      orange           = settings.palette.orange:rgb():hex(),
-      red              = settings.palette.red:rgb():hex(),
-    }
+local Theme = {}
+Theme.__index = Theme
+
+local new = function(theme_hsv)
+  local theme_rgb = {}
+  for name, value in pairs(theme_hsv) do
+    theme_rgb[name] = value:rgb()
   end
+
+  local theme_hex = {}
+  for name, value in pairs(theme_rgb) do
+    theme_hex[name] = value:hex()
+  end
+
+  local theme = {
+    hsv = theme_hsv,
+    rgb = theme_rgb,
+    hex = theme_hex
+  }
+
+  return setmetatable(theme, Theme)
 end
 
-return { new = new }
+local dark = function(palette)
+  local theme_hsv = {
+    background       = palette.background,
+    background_dark  = palette.background_dark,
+    background_light = palette.background_light,
+    contrast         = palette.contrast,
+    contrast_light   = palette.contrast_light,
+    foreground       = palette.foreground,
+    gray             = palette.gray,
+    green            = palette.green,
+    orange           = palette.orange,
+    red              = palette.red,
+  }
+
+  return new(theme_hsv)
+end
+
+local light = function(palette)
+  local theme_hsv = {
+    background       = palette.background,
+    background_dark  = palette.background_light,
+    background_light = palette.background_dark,
+    contrast         = palette.contrast,
+    contrast_light   = palette.contrast_light,
+    foreground       = palette.foreground,
+    gray             = palette.gray,
+    green            = palette.green,
+    orange           = palette.orange,
+    red              = palette.red,
+  }
+
+  return new(theme_hsv)
+end
+
+return { dark = dark, light = light }

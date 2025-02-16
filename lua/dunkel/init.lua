@@ -24,9 +24,13 @@ local function apply(opts)
 
   dunkel.settings.palette = palette.resolve(dunkel.settings)
 
-  dunkel.settings.theme = theme.new(dunkel.settings)
+  if dunkel.settings.dark_mode then
+    dunkel.settings.theme = theme.dark(dunkel.settings.palette)
+  else
+    dunkel.settings.theme = theme.light(dunkel.settings.palette)
+  end
 
-  colorscheme.configure(dunkel.settings)
+  colorscheme.configure(dunkel)
 end
 
 local function run(opts)
