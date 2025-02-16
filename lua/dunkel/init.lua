@@ -12,7 +12,7 @@ local dunkel = {
   opts = {},
 }
 
-local function apply(opts)
+local apply = function(opts)
   if opts.kontrast then
     vim.g.colors_name = 'dunkel-kontrast'
   else
@@ -33,28 +33,28 @@ local function apply(opts)
   colorscheme.configure(dunkel)
 end
 
-local function run(opts)
-  apply(opts)
-end
-
 local reload = function()
   apply({ kontrast = dunkel.settings.kontrast })
 end
 
-local function setup(opts)
-  dunkel.opts = vim.tbl_deep_extend('force', {}, opts)
+local run = function(opts)
+  local au_group = vim.api.nvim_create_augroup('dunkel', { clear = true })
+
+  vim.api.nvim_create_autocmd(
+    { "OptionSet" },
+    {
+      callback = reload,
+      group = au_group,
+      pattern = { "background" },
+    }
+  )
+
+  apply(opts)
 end
 
-local au_group = vim.api.nvim_create_augroup('dunkel', { clear = true })
-
-vim.api.nvim_create_autocmd(
-  { "OptionSet" },
-  {
-    callback = reload,
-    group = au_group,
-    pattern = { "background" },
-  }
-)
+local setup = function(opts)
+  dunkel.opts = vim.tbl_deep_extend('force', {}, opts)
+end
 
 return {
   run = run,
