@@ -32,7 +32,8 @@ local generate = function(theme)
     color_arguments = color_arguments .. color_argument(name, value)
   end
 
-  return string.format('export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \\\n%s"\n', color_arguments)
+  local result = string.format('export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \\\n%s"\n', color_arguments)
+  print(result)
 end
 
 return { generate = generate }

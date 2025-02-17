@@ -1,4 +1,5 @@
 local fzf = require('dunkel.command.colorscheme.application.fzf')
+local ripgrep = require('dunkel.command.colorscheme.application.ripgrep')
 local palette = require('dunkel.palette')
 local theme = require('dunkel.theme')
 
@@ -17,12 +18,12 @@ local M = {
   },
   applications = {
     ['fzf'] = fzf.generate,
+    ['ripgrep'] = ripgrep.generate,
   }
 }
 
 local applications = function(theme, command, ...)
-  local result = M.applications[command](theme)
-  print(result)
+  M.applications[command](theme)
 end
 
 local run = function(command, ...)

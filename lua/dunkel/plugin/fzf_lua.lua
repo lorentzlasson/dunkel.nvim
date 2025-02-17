@@ -1,48 +1,19 @@
 local hi = require('dunkel.colorscheme.util').hi
+local ripgrep = require('dunkel.util.ripgrep')
 
 local M = {
   ripgrep_arguments = nil
 }
 
-local ripgrep_fg = function(color, type)
-  return string.format(
-    "--colors '%s:fg:%s,%s,%s'",
-    type,
-    color.r.value,
-    color.g.value,
-    color.b.value
-  )
-end
-
-local ripgrep_clear = function(type)
-  return string.format("--colors '%s:none'", type)
-end
-
-local ripgrep_line = function(theme)
-  return ripgrep_fg(theme.contrast, 'line')
-end
-
-local ripgrep_path = function(theme)
-  return ripgrep_fg(theme.red, 'path')
-end
-
-local ripgrep_clear_all = function()
-  return string.format(
-    "%s %s %s %s",
-    ripgrep_clear('column'),
-    ripgrep_clear('line'),
-    ripgrep_clear('match'),
-    ripgrep_clear('path')
-  )
-end
-
 local ripgrep_arguments = function(theme)
-  local theme = theme.rgb
-  return string.format(
-    "%s %s %s",
-    ripgrep_clear_all(),
-    ripgrep_line(theme),
-    ripgrep_path(theme)
+  return table.concat(
+    {
+      table.concat(ripgrep.clear_all(), ' '),
+      table.concat(ripgrep.line(theme.rgb), ' '),
+      table.concat(ripgrep.match(theme.rgb), ' '),
+      table.concat(ripgrep.path(theme.rgb), ' '),
+    },
+    ' '
   )
 end
 
