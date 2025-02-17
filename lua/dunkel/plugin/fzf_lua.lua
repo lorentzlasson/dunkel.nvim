@@ -47,6 +47,10 @@ local ripgrep_arguments = function(theme)
 end
 
 local configure_ripgrep = function(theme)
+  if _G.FzfLua == nil then
+    return
+  end
+
   local arguments = ripgrep_arguments(theme)
 
   if M.ripgrep_arguments == nil then
