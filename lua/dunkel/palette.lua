@@ -57,22 +57,7 @@ function Palette:adjust(adjust)
   return adjusted
 end
 
-local function resolve(settings)
-  if settings.kontrast then
-    if settings.dark_mode then
-      return kontrast.dark
-    else
-      return kontrast.light
-    end
-  else
-    if settings.dark_mode then
-      return normal.dark
-    else
-      return normal.light
-    end
-  end
-end
-
 return {
-  resolve = resolve,
+  normal = normal,
+  kontrast = kontrast
 }

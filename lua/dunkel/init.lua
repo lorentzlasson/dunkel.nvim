@@ -27,11 +27,19 @@ local apply = function(opts)
   dunkel.settings.kontrast = opts.kontrast
   dunkel.settings.dark_mode = vim.o.background == 'dark'
 
-  dunkel.settings.palette = palette.resolve(dunkel.settings)
-
   if dunkel.settings.dark_mode then
+    if dunkel.settings.kontrast then
+      dunkel.settings.palette = palette.kontrast.dark
+    else
+      dunkel.settings.palette = palette.normal.dark
+    end
     dunkel.settings.theme = theme.dark(dunkel.settings.palette)
   else
+    if dunkel.settings.kontrast then
+      dunkel.settings.palette = palette.kontrast.light
+    else
+      dunkel.settings.palette = palette.normal.light
+    end
     dunkel.settings.theme = theme.light(dunkel.settings.palette)
   end
 
