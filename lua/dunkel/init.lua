@@ -4,17 +4,19 @@ local theme = require('dunkel.theme')
 
 local dunkel = {
   settings = {
-    kontrast = false,
+    kontrast  = false,
     dark_mode = false,
-    palette = nil,
-    theme = nil,
+    palette   = nil,
+    theme     = nil,
   },
-  plugins = {
-    fzf_lua = 'dunkel.plugin.fzf_lua',
-    nvim_tree = 'dunkel.plugin.nvim_tree',
+  plugins  = {
+    fzf_lua       = 'dunkel.plugin.fzf_lua',
+    nvim_tree     = 'dunkel.plugin.nvim_tree',
     vim_gitgutter = 'dunkel.plugin.vim_gitgutter',
   },
-  opts = {},
+  opts     = {
+    plugins = {}
+  },
 }
 
 local apply = function(opts)
@@ -66,7 +68,7 @@ local run = function(opts)
 end
 
 local setup = function(opts)
-  dunkel.opts = vim.tbl_deep_extend('force', {}, opts)
+  dunkel.opts = vim.tbl_deep_extend('force', dunkel.opts, opts)
 end
 
 return {
