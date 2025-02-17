@@ -36,10 +36,10 @@ local configure = function(dunkel)
   hi('DiagnosticUnderlineOk', { sp = theme.gray, underline = true })
   hi('DiagnosticUnderlineWarn', { sp = theme.gray, underline = true })
 
-  hi('DiffAdd', { fg = theme.green, bg = theme.background_dark })
+  hi('DiffAdd', { bg = theme.background_light })
   hi('DiffChange', { bg = theme.background_dark })
-  hi('DiffDelete', { fg = theme.red, bg = theme.background_dark })
-  hi('DiffText', { fg = theme.orange, bg = theme.background_dark, bold = true })
+  hi('DiffDelete', { fg = theme.red })
+  hi('DiffText', { bg = theme.background_dark, bold = true })
 
   hi('Directory', { fg = theme.foreground })
   hi('Error', { fg = theme.red })
