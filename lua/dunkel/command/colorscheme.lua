@@ -1,3 +1,4 @@
+local alacritty = require('dunkel.command.colorscheme.application.alacritty')
 local fzf = require('dunkel.command.colorscheme.application.fzf')
 local ripgrep = require('dunkel.command.colorscheme.application.ripgrep')
 local palette = require('dunkel.palette')
@@ -17,6 +18,7 @@ local M = {
     ['light-kontrast'] = theme.light,
   },
   applications = {
+    ['alacritty'] = alacritty.generate,
     ['fzf'] = fzf.generate,
     ['ripgrep'] = ripgrep.generate,
   }
