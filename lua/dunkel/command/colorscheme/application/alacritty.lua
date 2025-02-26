@@ -5,13 +5,13 @@ end
 local create_colors = function(theme)
   return {
     create_color('black', theme.hex.background_dark),
-    create_color('blue', theme.hex.red),
-    create_color('cyan', theme.hex.gray),
+    create_color('blue', theme.hex.contrast_light),
+    create_color('cyan', theme.hex.contrast_light),
     create_color('green', theme.hex.green),
     create_color('magenta', theme.hex.orange),
     create_color('red', theme.hex.red),
     create_color('white', theme.hex.contrast),
-    create_color('yellow', theme.hex.contrast_light),
+    create_color('yellow', theme.hex.orange),
   }
 end
 
