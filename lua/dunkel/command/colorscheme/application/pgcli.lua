@@ -1,0 +1,37 @@
+local generate = function(theme)
+  local c256 = theme.color_256
+
+  print("syntax_style = native")
+  print("[colors]")
+  print("arg-toolbar = 'noinherit bold'")
+  print("arg-toolbar.text = 'nobold'")
+  print("search-toolbar = 'noinherit bold'")
+  print("search-toolbar.text = 'nobold'")
+  print("system-toolbar = 'noinherit bold'")
+  print(string.format("bottom-toolbar = 'bg:%s %s'", c256.background, c256.foreground))
+  print(string.format("bottom-toolbar.off = 'bg:%s %s'", c256.background, c256.gray))
+  print(string.format("bottom-toolbar.on = 'bg:#282828 #d7d7d7'", c256.background, c256.contrast))
+  print(string.format("bottom-toolbar.transaction.failed = 'bg:%s %s bold'", c256.background, c256.red))
+  print(string.format("bottom-toolbar.transaction.valid = 'bg:%s %s bold'", c256.background, c256.green))
+  print(string.format("completion-menu.completion = 'bg:%s %s'", c256.background_dark, c256.foreground))
+  print(string.format("completion-menu.completion.current = 'bg:%s %s'", c256.foreground, c256.background))
+  print(string.format("completion-menu.meta.completion = 'bg:%s %s'", c256.background_dark, c256.red))
+  print(string.format("completion-menu.meta.completion.current = 'bg:%s %s'", c256.background_light, c256.red))
+  print(string.format("completion-menu.multi-column-meta = 'bg:%s %s'", c256.background_dark, c256.red))
+  print(string.format("keyword = 'bold %s'", c256.red))
+  print(string.format("literal.number = '%s'", c256.contrast))
+  print(string.format("literal.string = '%s'", c256.contrast))
+  print(string.format("output.even-row = 'bg:%s'", c256.background))
+  print(string.format("output.header = '%s bold'", c256.green))
+  print(string.format("output.null = '%s'", c256.gray))
+  print(string.format("output.odd-row = 'bg:%s'", c256.background))
+  print(string.format("scrollbar = '%s'", c256.red))
+  print(string.format("scrollbar.arrow = 'bg:%s'", c256.background))
+  print(string.format("search = '%s bg:%s'", c256.contrast, c256.background))
+  print(string.format("search.current = '%s bg:%s'", c256.contrast, c256.background))
+  print(string.format("selected = '%s bg:%s'", c256.foreground, c256.background))
+
+  print("\n")
+end
+
+return { generate = generate }

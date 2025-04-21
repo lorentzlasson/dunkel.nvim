@@ -88,7 +88,7 @@ end
 local Hsv = {}
 Hsv.__index = Hsv
 
-local function new(hue, saturation, value)
+local function new(hue, saturation, value, fallback_256_color)
   if getmetatable(hue) ~= H then
     return nil
   end
@@ -101,7 +101,14 @@ local function new(hue, saturation, value)
     return nil
   end
 
-  return setmetatable({ h = hue, s = saturation, v = value }, Hsv)
+  return setmetatable({
+      h = hue,
+      s = saturation,
+      v = value,
+      fallback_256_color = fallback_256_color
+    },
+    Hsv
+  )
 end
 
 local function rgb_prime(h_value, c, x)

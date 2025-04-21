@@ -1,7 +1,9 @@
 local new = function(theme_hsv)
   local theme_rgb = {}
+  local theme_color_256 = {}
   for name, value in pairs(theme_hsv) do
     theme_rgb[name] = value:rgb()
+    theme_color_256[name] = value.fallback_256_color
   end
 
   local theme_hex = {}
@@ -12,7 +14,8 @@ local new = function(theme_hsv)
   return {
     hsv = theme_hsv,
     rgb = theme_rgb,
-    hex = theme_hex
+    hex = theme_hex,
+    color_256 = theme_color_256,
   }
 end
 

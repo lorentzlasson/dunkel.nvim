@@ -4,7 +4,7 @@ local palette_normal = require('dunkel.palette.normal')
 local M = {
   palettes = {
     ['dark']           = palette_normal.dark,
-    ['dark-kontrast']  = palette_kontrast.light,
+    ['dark-kontrast']  = palette_kontrast.dark,
     ['light']          = palette_normal.light,
     ['light-kontrast'] = palette_kontrast.light,
   }
