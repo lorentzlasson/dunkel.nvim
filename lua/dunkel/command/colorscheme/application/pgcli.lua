@@ -1,7 +1,7 @@
 local generate = function(theme)
   local c256 = theme.color_256
 
-  print("syntax_style = native")
+  print("syntax_style = default")
   print("[colors]")
   print("arg-toolbar = 'noinherit bold'")
   print("arg-toolbar.text = 'nobold'")
