@@ -99,6 +99,13 @@ local configure = function(dunkel)
   hi('@type.css', { fg = theme.red })
   hi('@variable', { fg = theme.foreground })
 
+  hi('@markup.heading.1.markdown', { bold = true, fg = theme.contrast })
+  hi('@markup.heading.2.markdown', { bold = true, fg = theme.contrast })
+  hi('@markup.heading.3.markdown', { bold = true, fg = theme.contrast })
+  hi('@markup.heading.4.markdown', { bold = true, fg = theme.contrast })
+  hi('@markup.heading.5.markdown', { bold = true, fg = theme.contrast })
+  hi('@markup.heading.6.markdown', { bold = true, fg = theme.contrast })
+
   for plugin, enabled in pairs(dunkel.opts.plugins) do
     if enabled and dunkel.plugins[plugin] then
       require(dunkel.plugins[plugin]).configure(dunkel)
