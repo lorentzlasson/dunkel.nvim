@@ -15,8 +15,22 @@ local create_colors = function(theme)
   }
 end
 
+local create_bright_colors = function(theme)
+  return {
+    create_color('black', theme.hex.gray),
+    create_color('blue', theme.hex.contrast_light),
+    create_color('cyan', theme.hex.contrast_light),
+    create_color('green', theme.hex.green),
+    create_color('magenta', theme.hex.orange),
+    create_color('red', theme.hex.red),
+    create_color('white', theme.hex.contrast),
+    create_color('yellow', theme.hex.orange),
+  }
+end
+
 local generate = function(theme)
   local colors = table.concat(create_colors(theme), '\n')
+  local bright_colors = table.concat(create_bright_colors(theme), '\n')
 
   print('[colors]\n')
   print(
@@ -29,7 +43,7 @@ local generate = function(theme)
   print('\n')
 
   print('[colors.bright]\n')
-  print(colors)
+  print(bright_colors)
   print('\n')
 
   print('[colors.normal]\n')
