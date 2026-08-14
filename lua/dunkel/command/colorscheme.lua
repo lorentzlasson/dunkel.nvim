@@ -1,5 +1,6 @@
 local alacritty = require('dunkel.command.colorscheme.application.alacritty')
 local fzf = require('dunkel.command.colorscheme.application.fzf')
+local ghostty = require('dunkel.command.colorscheme.application.ghostty')
 local palette = require('dunkel.palette')
 local pgcli = require('dunkel.command.colorscheme.application.pgcli')
 local ripgrep = require('dunkel.command.colorscheme.application.ripgrep')
@@ -21,6 +22,7 @@ local M = {
   applications = {
     ['alacritty'] = alacritty.generate,
     ['fzf'] = fzf.generate,
+    ['ghostty'] = ghostty.generate,
     ['pgcli'] = pgcli.generate,
     ['ripgrep'] = ripgrep.generate,
   }
