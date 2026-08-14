@@ -21,7 +21,7 @@ end
 
 local create_bright_colors = function(theme)
   return {
-    create_palette_color(8, theme.hex.gray),
+    create_palette_color(8, theme.hex.background_light),
     create_palette_color(9, theme.hex.red),
     create_palette_color(10, theme.hex.green),
     create_palette_color(11, theme.hex.orange),
