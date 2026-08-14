@@ -7,6 +7,13 @@ occasionally interrupted by a car passing by - and you, in transit between islan
 
 **A neovim colorscheme**
 
+## Fork
+
+This is a fork of [fabrlyn/dunkel.nvim](https://codeberg.org/fabrlyn/dunkel.nvim) that adds:
+
+- a `purple` accent color in all four palettes, used for ANSI magenta in terminal exports
+- a `ghostty` export target: `:Dunkel colorscheme dark-kontrast ghostty`
+
 ## Installation
 
 After installing `dunkel.nvim`, choose between one of the [four configurations](#colorscheme).
