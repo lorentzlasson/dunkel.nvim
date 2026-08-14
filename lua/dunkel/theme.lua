@@ -30,6 +30,7 @@ local dark = function(palette)
     gray             = palette.gray,
     green            = palette.green,
     orange           = palette.orange,
+    purple           = palette.purple,
     red              = palette.red,
   }
 
@@ -47,6 +48,7 @@ local light = function(palette)
     gray             = palette.gray,
     green            = palette.green,
     orange           = palette.orange,
+    purple           = palette.purple,
     red              = palette.red,
   }
 

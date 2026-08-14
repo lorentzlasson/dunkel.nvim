@@ -9,6 +9,7 @@ local foreground       = hsv.new(hsv.h(0), hsv.s(0), hsv.v(14.9), '#262626')
 local gray             = hsv.new(hsv.h(0), hsv.s(0), hsv.v(34.9), '#585858')
 local green            = hsv.new(hsv.h(114), hsv.s(100), hsv.v(30), '#005f00')
 local orange           = hsv.new(hsv.h(25), hsv.s(100), hsv.v(78), '#d75f00')
+local purple           = hsv.new(hsv.h(300), hsv.s(100), hsv.v(61.8), '#af00af')
 local red              = hsv.new(hsv.h(7), hsv.s(100), hsv.v(61.8), '#af0000')
 
 return {
@@ -21,5 +22,6 @@ return {
   gray             = gray,
   green            = green,
   orange           = orange,
+  purple           = purple,
   red              = red,
 }
